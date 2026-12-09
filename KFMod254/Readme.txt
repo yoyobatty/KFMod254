@@ -48,7 +48,7 @@ Settings > Game has the Gore Level: Extreme, Normal, Reduced or None.
 
 RUNNING A SERVER
 
-KFServer.bat in the KFMod254 folder starts a dedicated server on KF-BioticsLab with five bots.
+KFServer.bat in the KFMod254 folder starts a dedicated server on KF-Offices with five bots.
 Change the map name in it to start on another map.
 
 To add bots as an administrator:
