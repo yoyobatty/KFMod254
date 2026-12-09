@@ -34,6 +34,17 @@ their files.
   the new one next to it as `KFServer.bat.new`.
 - Your settings (`System\KFMod254.ini`, `System\KFMod254User.ini`), your own maps and your logs are never touched.
 
+## Linux
+
+Same idea with [`update.sh`](KFMod254/update.sh) (needs `curl`, which most systems have):
+
+- New install: make an empty `KFMod254` folder in your UT2004 folder, put `update.sh` from this repo in it and run
+  `bash update.sh`. It downloads the whole mod.
+- Update: run `bash update.sh` in your `KFMod254` folder. `bash update.sh --check` only lists what would change.
+
+To play, start the game from your UT2004 `System` folder with `-mod=KFMod254`. Folder names are case-sensitive on
+Linux, so keep it `KFMod254`.
+
 ## What's new
 
 The top of `KFMod254\Readme.txt`, and the [Releases](https://github.com/yoyobatty/KFMod254/releases) page (one release per build).
