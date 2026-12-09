@@ -1,0 +1,994 @@
+[ACTION_KFHardChangeMap]
+ActionString="Main menu"
+
+[Axe]
+Description="A common two-handed fireman's axe."
+ItemName="Axe"
+
+[AxePickup]
+PickupMessage="You got the Fire Axe."
+
+[AxeVoid]
+Description="An axe that should not exist. Its edge flies, and you go where it lands."
+ItemName="Void Executioner"
+
+[AxeVoidPickup]
+PickupMessage="You got the Void Executioner."
+
+[BFG]
+Description="A Horzine prototype plasma cannon built on a L.A.W's frame."
+ItemName="BFG 9000"
+
+[BFGAmmo]
+ItemName="BFG Cells"
+
+[BFGPickup]
+PickupMessage="You got the BFG 9000!"
+
+[Bat]
+Description="This bit of broken pipe looks like it was pried from a gas-line."
+ItemName="Broken Pipe"
+
+[BatPickup]
+PickupMessage="You got a broken pipe."
+
+[BileAmmo]
+ItemName="Bile shells"
+
+[BileBarrels]
+Description="A double barrel that throws pods of Bloat bile. They stick to what they hit, swell and burst, and a specimen that dies of it bursts in turn."
+ItemName="Bile Barrels"
+
+[BileBarrelsPickup]
+PickupMessage="You got the Bile Barrels!"
+
+[BoomStick]
+Description="A double barreled shotgun used by big game hunters. It fires two slugs simultaneously and can bring down even the largest targets, quickly."
+ItemName="Hunting Shotgun"
+
+[BoomStickKillMessage]
+KillString="H O L Y  F U C K I N G  S H I T !!!!!"
+
+[BoomStickPickup]
+PickupMessage="You got the Hunting Shotgun"
+
+[BoomStickSuper]
+Description="Boom."
+ItemName="Super Hunting Shotgun"
+
+[BoomStickSuperPickup]
+PickupMessage="You got the Super Hunting Shotgun"
+
+[BoomStickSwitchMessage]
+SwitchMessage[0]="Set to slugs."
+SwitchMessage[1]="Set to buckshot."
+
+[BoomerangBlade]
+Description="A knife balanced by someone with too much time. Thrown, it goes through whatever is in its way and comes back to the hand."
+ItemName="Boomerang Blade"
+
+[BoomerangBladePickup]
+PickupMessage="You got the Boomerang Blade!"
+
+[BowlingAmmo]
+ItemName="Bowling balls"
+
+[BowlingLauncher]
+Description="Someone at Horzine spent a weekend on this. It fires a bowling ball at a speed bowling balls should not reach, and it rolls on through everything in its way."
+ItemName="Bowling Launcher"
+
+[BowlingLauncherPickup]
+PickupMessage="You got the Bowling Launcher!"
+
+[Bullpup]
+Description="A military grade automatic rifle. Can be fired in semi-auto or full auto firemodes and comes equipped with a scope for increased accuracy."
+ItemName="Bullpup"
+
+[BullpupAmmo]
+ItemName="Bullpup bullets"
+
+[BullpupAmmoDM]
+ItemName="Bullpup bullets"
+
+[BullpupAmmoPickup]
+PickupMessage="Rounds (5.56 NATO)"
+
+[BullpupPickup]
+PickupMessage="You got the Bullpup"
+
+[BullpupSuperAmmoPickup]
+PickupMessage="BullpupSuperAmmoPickup"
+
+[BullpupSwitchMessage]
+SwitchMessage[0]="Set to 3 round burst."
+SwitchMessage[1]="Set to automatic."
+
+[CashPickup]
+PickupMessage="You found a wad of cash"
+
+[Chainsaw]
+Description="A gas powered industrial strength chainsaw. "
+ItemName="Chainsaw"
+
+[ChainsawAmmo]
+ItemName="can of gas"
+
+[ChainsawAmmoPickup]
+PickupMessage="Found 25 units of gas"
+
+[ChainsawPickup]
+PickupMessage="You got the Chainsaw."
+
+[Claws]
+Description="Bloody and Sharp. Yikes! "
+ItemName="Fists"
+
+[ClawsPickup]
+PickupMessage="Claws!"
+
+[Crossbow]
+Description="A recreational hunting weapon, featuring a firing trigger and an a powerful integrated scope. "
+ItemName="Compound Crossbow"
+
+[CrossbowAmmo]
+ItemName="An arrow"
+
+[CrossbowAmmoPickup]
+PickupMessage="Bolts"
+
+[CrossbowPickup]
+PickupMessage="You got the Xbow."
+
+[CrossbowSuperAmmoPickup]
+PickupMessage="CrossbowSuperAmmoPickup"
+
+[CryoAmmo]
+ItemName="Cryo cartridges"
+
+[CryoCannon]
+Description="A Horzine prototype freeze gun on a crossbow's frame. Its bolt bursts into a freezing cloud that freezes specimens solid; frozen ones break like glass."
+ItemName="Cryo Cannon"
+
+[CryoPickup]
+PickupMessage="You got the Cryo Cannon"
+
+[DBShotgunAmmo]
+ItemName="Shotgun Ammo"
+
+[DBShotgunAmmoPickup]
+PickupMessage="12 Gauge Premium Slugs"
+
+[DBShotgunSuperAmmoPickup]
+PickupMessage="SuperAmmoPickup"
+
+[DamTypeArcFlash]
+DeathString="%k vaporised %o with an arc flash (Blue Inferno)."
+FemaleSuicide="%o vaporised herself."
+MaleSuicide="%o vaporised himself."
+
+[DamTypeAxeSlash]
+DeathString="%k cleaved %o in two."
+FemaleSuicide="%o cut herself in two."
+MaleSuicide="%o cut himself in two."
+
+[DamTypeBFG]
+DeathString="%k erased %o with the BFG 9000."
+FemaleSuicide="%o erased herself."
+MaleSuicide="%o erased himself."
+
+[DamTypeBilePod]
+DeathString="%k dissolved %o."
+
+[DamTypeBleedOut]
+DeathString="%o bled out."
+FemaleSuicide="%o bled out."
+MaleSuicide="%o bled out."
+
+[DamTypeBoomerang]
+DeathString="%k's blade went through %o, and came back."
+
+[DamTypeBowling]
+DeathString="%k bowled %o over."
+
+[DamTypeBullpup]
+DeathString="ÿ%k killed %o (Bullpup)."
+FemaleSuicide="%o shot herself in the foot."
+MaleSuicide="%o shot himself in the foot."
+
+[DamTypeClaws]
+DeathString="%o was mauled by ÿ%k."
+FemaleSuicide="%o shot herself in the foot."
+MaleSuicide="%o shot himself in the foot."
+
+[DamTypeCrossbowHeadShot]
+DeathString="ÿ%k put an arrow in %o's head."
+FemaleSuicide="%o shot herself in the head."
+MaleSuicide="%o shot himself in the head."
+
+[DamTypeCryo]
+DeathString="%k froze %o solid."
+FemaleSuicide="%o froze herself."
+MaleSuicide="%o froze himself."
+
+[DamTypeDBShotgun]
+DeathString="ï¿½%k killed %o (DB Shotgun)."
+FemaleSuicide="%o shot herself in the foot."
+MaleSuicide="%o shot himself in the foot."
+
+[DamTypeDeagle]
+DeathString="ï¿½%k killed %o (Deagle)."
+FemaleSuicide="%o shot herself in the foot."
+MaleSuicide="%o shot himself in the foot."
+
+[DamTypeDeagleExplode]
+DeathString="%o filled %k's body with shrapnel."
+FemaleSuicide="%o blew up."
+MaleSuicide="%o blew up."
+
+[DamTypeDecapitation]
+DeathString="%o was beat down by %k."
+FemaleSuicide="%o beat herself down."
+MaleSuicide="%o beat himself down."
+
+[DamTypeDualies]
+DeathString="ï¿½%k killed %o (Dualies)."
+FemaleSuicide="%o shot herself in the foot."
+MaleSuicide="%o shot himself in the foot."
+
+[DamTypeEventHorizon]
+DeathString="%k dropped %o past the event horizon."
+
+[DamTypeExplosiveShotgun]
+DeathString="%o was blown apart by %k's explosive shell."
+FemaleSuicide="%o blew themselves up."
+MaleSuicide="%o blew themselves up."
+
+[DamTypeFish]
+DeathString="%k slapped %o with a fish."
+
+[DamTypeFlamethrower]
+DeathString="ï¿½%k incinerated %o (Flamethrower)."
+FemaleSuicide="%o roasted herself alive."
+MaleSuicide="%o roasted himself alive."
+
+[DamTypeFrag]
+DeathString="%o filled %k's body with shrapnel."
+FemaleSuicide="%o blew up."
+MaleSuicide="%o blew up."
+
+[DamTypeGale]
+DeathString="%k blew %o away."
+
+[DamTypeGaleSlam]
+DeathString="%k threw %o into a wall."
+
+[DamTypeGasFlash]
+DeathString="%k's fuel cloud went up under %o."
+FemaleSuicide="%o lit her own fuel cloud."
+MaleSuicide="%o lit his own fuel cloud."
+
+[DamTypeGibShot]
+DeathString="%o was pelted to death with meat by %k."
+FemaleSuicide="%o choked on meat."
+MaleSuicide="%o choked on meat."
+
+[DamTypeGlory]
+DeathString="%o was torn apart by %k."
+
+[DamTypeGoreShot]
+DeathString="%o was flattened by a flying corpse from %k's Gore Cannon."
+FemaleSuicide="%o was flattened by a corpse."
+MaleSuicide="%o was flattened by a corpse."
+
+[DamTypeGoreSuck]
+DeathString="%o was vacuumed into %k's Gore Cannon."
+FemaleSuicide="%o vacuumed herself."
+MaleSuicide="%o vacuumed himself."
+
+[DamTypeHive]
+DeathString="%k stung %o to death."
+
+[DamTypeInflate]
+DeathString="%k popped %o."
+
+[DamTypeKingBeam]
+DeathString="%o was burned through by the King Fleshpound."
+
+[DamTypeKingPound]
+DeathString="%o was crushed by the King Fleshpound."
+
+[DamTypeLAW]
+DeathString="%o annihilated %k."
+FemaleSuicide="%o blew up."
+MaleSuicide="%o blew up."
+
+[DamTypeLaser]
+DeathString="%k cut %o in two."
+
+[DamTypeMaul]
+DeathString="%k rang %o's bell."
+
+[DamTypeMedicNade]
+DeathString="%k poisoned %o (MedicNade)."
+FemaleSuicide="%o poisoned herself."
+MaleSuicide="%o poisoned himself."
+
+[DamTypeMelee]
+DeathString="%o was beat down by %k."
+FemaleSuicide="%o beat herself down."
+MaleSuicide="%o beat himself down."
+
+[DamTypePhase]
+DeathString="%k shot %o through the wall."
+
+[DamTypePoundCrushed]
+DeathString="%o was pounded by %k."
+FemaleSuicide="%o was pounded."
+MaleSuicide="%o was pounded."
+
+[DamTypeRailgun]
+DeathString="%k railed %o."
+
+[DamTypeRevolver]
+DeathString="%k blew %o away with a magnum (Revolver)."
+
+[DamTypeShotgun]
+DeathString="ï¿½%k killed %o (Shotgun)."
+FemaleSuicide="%o shot herself in the foot."
+MaleSuicide="%o shot himself in the foot."
+
+[DamTypeShotgunFire]
+DeathString="ï¿½%k killed %o (Shotgun firebug)."
+FemaleSuicide="%o shot herself in the foot."
+MaleSuicide="%o shot himself in the foot."
+
+[DamTypeShrapnel]
+DeathString="%o shredded %k with sharpnel."
+FemaleSuicide="%o filled themselves with sharpnel wounds."
+MaleSuicide="%o filled themselves with sharpnel wounds."
+
+[DamTypeSingularity]
+DeathString="%k fed %o to a black hole."
+FemaleSuicide="%o went into a black hole."
+MaleSuicide="%o went into a black hole."
+
+[DamTypeSludge]
+DeathString="%k drowned %o in sludge."
+
+[DamTypeStunNade]
+DeathString="%o filled %k's body with shrapnel."
+FemaleSuicide="%o grenaded her dumb self."
+MaleSuicide="%o grenaded his dumb self."
+
+[DamTypeSunspot]
+DeathString="%k burnt a hole in %o."
+
+[DamTypeUnWeld]
+DeathString="ÿ%k welded %o (Welder)."
+FemaleSuicide="%o was welded."
+MaleSuicide="%o was welded."
+
+[DamTypeVoidBlast]
+DeathString="%o was in the way when %k came through the void."
+FemaleSuicide="%o tore herself through the void."
+MaleSuicide="%o tore himself through the void."
+
+[DamTypeVomit]
+DeathString="%o was corroded by %k's vomit."
+FemaleSuicide="%o was corroded by some vomit."
+MaleSuicide="%o was corroded by some vomit."
+
+[DamTypeWelder]
+DeathString="ÿ%k welded %o (Welder)."
+FemaleSuicide="%o was welded."
+MaleSuicide="%o was welded."
+
+[DamTypeWinchester]
+DeathString="ï¿½%k killed %o (Winchester)."
+FemaleSuicide="%o shot herself in the foot."
+MaleSuicide="%o shot himself in the foot."
+
+[DamTypeZap]
+DeathString="%k electrocuted %o (Blue Inferno)."
+FemaleSuicide="%o electrocuted herself."
+MaleSuicide="%o electrocuted himself."
+
+[Deagle]
+Description=".50 calibre action express handgun. This is about as big and nasty as personal weapons are going to get. But with a 7 round magazine, it should be used conservatively.  "
+ItemName="Handcannon"
+
+[DeagleAmmo]
+ItemName="Deagle bullets"
+
+[DeagleAmmoPickup]
+PickupMessage="Rounds (.300 JHP)"
+
+[DeaglePickup]
+PickupMessage="You got the Handcannon"
+
+[DeagleSuperAmmoPickup]
+PickupMessage="DeagleSuperAmmoPickup"
+
+[DiscoAmmo]
+ItemName="Disco Grenades"
+
+[DiscoFrag]
+Description="Nobody at Horzine will say what this was meant for. A mirror ball opens in the air, and every specimen near it forgets what it was doing."
+ItemName="Disco Grenades"
+
+[DiscoFragPickup]
+PickupMessage="You got the Disco Grenades!"
+
+[DualMPistolAmmo]
+ItemName="Dualies bullets"
+
+[DualMachinePistols]
+Description="A pair of custom 9mm pistols. What they lack in stopping power, they compensate for with a quick refire."
+ItemName="Dual Machine Pistols"
+
+[DualMachinePistolsPickup]
+PickupMessage="You found the dual machine pistols"
+
+[Dualies]
+Description="A pair of custom 9mm pistols. What they lack in stopping power, they compensate for with a quick refire."
+ItemName="Dual 9mms"
+
+[DualiesAmmo]
+ItemName="Dualies bullets"
+
+[DualiesAmmoPickup]
+PickupMessage="Rounds (9mm)"
+
+[DualiesPickup]
+PickupMessage="You found another 9mm handgun"
+
+[EventHorizon]
+Description="A Horzine prototype on a Deagle's frame. Its slug opens a small black hole where it lands, which drags in what is near and throws it out again."
+ItemName="Event Horizon"
+
+[EventHorizonAmmo]
+ItemName="Event Horizon slugs"
+
+[EventHorizonPickup]
+PickupMessage="You got the Event Horizon!"
+
+[ExplosiveShotgunAmmo]
+ItemName="Explosive Shells"
+
+[ExplosiveShotgunAmmoPickup]
+PickupMessage="Explosive Shells"
+
+[FTAmmoPickup]
+PickupMessage="ML of Napalm"
+
+[FirstAidKit]
+PickupMessage="You used a First Aid Kit"
+
+[FirstAidKitMP]
+PickupMessage="You used a First Aid Kit"
+
+[FishBat]
+Description="It was in the Horzine canteen. It is still in one piece, somehow."
+ItemName="Fish"
+
+[FishBatPickup]
+PickupMessage="You got the Fish!"
+
+[FlameAmmo]
+ItemName="Fuel Canisters"
+
+[FlameThrower]
+Description="A deadly experimental weapon designed by Horzine industries. It can fire streams of burning liquid which ignite on contact."
+ItemName="FlameThrower"
+
+[FlameThrowerPickup]
+PickupMessage="You got the FlameThrower"
+
+[Frag]
+Description="the frag grenade releases a dense cloud of shrapnel in a large area of effect around its detonation zone. Use with caution. "
+ItemName="Frag Grenade"
+
+[FragAmmo]
+ItemName="A Grenade"
+
+[FragAmmoPickup]
+PickupMessage="Frag Grenades"
+
+[FragPickup]
+PickupMessage="You got the Frag Grenades"
+
+[GaleAmmo]
+ItemName="Gale charges"
+
+[GaleCannon]
+Description="A Horzine riot gun with no shot in it, only a wall of air that throws everything before it. Specimens thrown into a wall take it badly."
+ItemName="Gale Cannon"
+
+[GaleCannonPickup]
+PickupMessage="You got the Gale Cannon!"
+
+[GoreAmmo]
+ItemName="Meat"
+
+[GoreCannon]
+Description="A L.A.W refitted as a meat gun: it vacuums up bodies and giblets and fires them back."
+ItemName="Gore Cannon"
+
+[GoreCannonPickup]
+PickupMessage="You got the Gore Cannon."
+
+[GravityMaul]
+Description="A length of pipe with a gravity coil wired to the end. Each blow sends out a ring that throws everything round what it hit away."
+ItemName="Gravity Maul"
+
+[GravityMaulPickup]
+PickupMessage="You got the Gravity Maul!"
+
+[HUDKillingFloor]
+YouveWonTheMatch="Your squad survived! "
+YouveLostTheMatch="Squad eliminated."
+
+[HUDKillingFloorSP]
+YouveWonTheMatch="Mission Complete."
+YouveLostTheMatch="Mission Failed."
+
+[HiveAmmo]
+ItemName="Hive darts"
+
+[HiveDarts]
+Description="Fires darts that hunt specimens down and sting. The venom builds up, and a specimen with enough of it in it bursts, and the darts go looking for the next."
+ItemName="Hive Darts"
+
+[HiveDartsPickup]
+PickupMessage="You got the Hive Darts!"
+
+[Inflator]
+Description="A flamethrower with the fuel let out and a compressor put in. Keep the hose on a specimen and it swells up, drifts off the floor, and goes pop."
+ItemName="Inflator"
+
+[InflatorAmmo]
+ItemName="Air"
+
+[InflatorPickup]
+PickupMessage="You got the Inflator!"
+
+[KFAutoGun]
+VehicleNameString="Sentinel"
+
+[KFBeatDownMut]
+FriendlyName="BeatDown"
+Description="Melee Weapons only. For ye hard'uns."
+
+[KFBowlMessage]
+Words[0]="STRIKE!"
+Words[1]="SPARE!"
+Words[2]="GUTTER BALL"
+
+[KFClotMut]
+FriendlyName="KF Clot Mutator"
+Description="Only Clots will appear during the game."
+
+[KFConsole]
+SMStateName[2]="Need Support"
+SMStateName[3]="Form Up"
+SMStateName[4]="Take This"
+SMStateName[5]="Going Trading"
+SMStateName[6]="MEDIC!"
+SMStateName[7]="I'm Welding"
+SMStateName[8]="I'm Covering"
+SMStateName[9]="Taunt Anim"
+
+[KFDMGameType]
+GameName="Feud"
+Description="Straight up Deathmatching with KF weapons."
+
+[KFDeathMessage]
+KilledString="was slaughtered by"
+
+[KFEndlessGameType]
+GameName="Endless Killing Floor"
+Description="Survive endless waves of specimens. The trader is always open. How long can you last?"
+
+[KFFPMut]
+FriendlyName="Poundamonium!"
+Description="Only Fleshpounds will appear during the game. Bring a big gun."
+
+[KFGameMessages]
+NoLateJoiners="This server does not accept late joiners."
+
+[KFGameType]
+KFSurvivalPropText[0]="Wave Start Spawn Period"
+KFSurvivalPropText[1]="Wave Spawn Period"
+KFSurvivalPropText[2]="Starting Cash"
+KFSurvivalPropText[3]="No Bots"
+KFSurvivalPropText[4]="No Late Joiners"
+KFSurvivalPropText[5]="Lobby TimeOut"
+KFSurvivalPropText[6]="Specimen HealthBars"
+KFSurvivalPropText[7]="Wave Downtime"
+KFSurvivalDescText[0]="Specify time between successive spawns at start of waves(recommended:6.0), lower values may hurt performance!"
+KFSurvivalDescText[1]="Specify time between successive spawns during a wave(recommended:3.0), lower values may hurt performance!"
+KFSurvivalDescText[2]="Specify how much money players should begin the game with. (Max 300)"
+KFSurvivalDescText[3]="Check this box to remove bots from the game."
+KFSurvivalDescText[4]="Check this box to stop people from joining after the game has started."
+KFSurvivalDescText[5]="Set the maximum time on the lobby screen which can elapse after one player has clicked ready before the game automatically starts. "
+KFSurvivalDescText[6]="If true, specimens will have visible health indicators above their heads"
+KFSurvivalDescText[7]="The based amount of time (in seconds) to count between waves."
+KFHints=("Aiming for the head is a good idea. If you score a critical headshot, you can remove a Specimen's head, rendering them unable to use special abilities, and increasing any further damage they take.","While you can use your medical syringe to heal your own wounds, it is far more effective when used on a team mate.","The Fleshpound Specimen cannot be stunned. Avoid engaging in melee combat with it.","A grenade can be thrown even when you have another weapon drawn by pressing the throw grenade kotkey.","To reload the Combat Shotgun or Winchester press and HOLD the reload key to continue inserting shells.","Some Specimens will perform combo attacks, allowing them to strike you two or even three times in an instant. Stay on your guard in close quarters.","Doors that have been destroyed will respawn at the end of each wave. If your defenses are compromised, try again later.","The volatile liquids the Bloat carries in its belly have a propensity for catching fire.","Your movement speed is affected by your weight total. You can also run faster carrying a melee weapon than a gun.","Bloats will explode in a shower of acidic goop when they die. Keep your distance when taking them down.","Stalkers blend in with their surroundings when not attacking. Train your eye to look for subtle movements.","The Trader will only open her shop for a brief time when the coast is clear. You'll have to find where she is situated in each map, and plan your shopping beforehand.","The larger and more difficult the Specimen you kill, the more cash you will be awarded.","Surviving players receive a cash bonus at the end of each round.","The Siren's sonics can detonate incoming explosives. Be wary of using explosive weapons when she screams.")
+DefaultPlayerName="Fresh Meat"
+GameName="Killing Floor"
+Description="They are coming. There's nothing but you and your squad standing between a mass of escaped laboratory horrors and the world at large."
+GIPropsDisplayText[0]="KF Game Difficulty"
+GIPropDescText[0]="Change the game difficulty. Anything above Normal will cause increased zombie speed, damage and health among other things..."
+GIPropsExtras[0]="1.500000;Easy;3.000000;Normal;4.000000;Skilled;5.000000;Elite;7.000000;Suicidal"
+
+[KFInfectedSpecies]
+SpeciesName="Infected"
+
+[KFInstantFire]
+MessageNoAmmo=" is Empty."
+
+[KFInvasionMessage]
+SameTeamKill="was team-killed by"
+KilledByMonster="was killed by"
+OutMessage="has died."
+
+[KFKeyPickup]
+PickupMessage="You found a key"
+
+[KFLastManStandingMsg]
+LastManStandStr="You are the only one left..."
+
+[KFMainMessages]
+ShopBootMsg="You can't stay in this shop after closing"
+HasWeaponMsg="You already have this weapon"
+NoCarryMoreMsg="You can not carry this weapon"
+ShopItBase="Press 'USE' key to TRADE"
+
+[KFMessageTrigger]
+Message="My Message"
+
+[KFSPGameType]
+GameName="Story"
+Description="Story Based Cooperative Gameplay."
+
+[KFSPNoteMessage]
+NoteText="This is default note text"
+
+[KFSPObjectiveBoard]
+titlestring="Current Objective:"
+NoObjString="No Objectives"
+
+[KFScoreBoard]
+TeamScoreString="Cash Bonus:"
+WaveString="Wave"
+HealthText="Health"
+KillsText="Kills/Deaths"
+PointsText="Cash"
+OutText="DEAD"
+OutFireText="   You are dead. Fire to view other players."
+SkillLevel[1]="Easy"
+SkillLevel[3]="Normal"
+SkillLevel[4]="Skilled"
+SkillLevel[5]="Elite"
+SkillLevel[7]="Suicidal"
+Restart="   You were killed..."
+Ended="The game has ended."
+SpectatorsText="Spectators:"
+
+[KFShadeMut]
+FriendlyName="Bloody Araneae"
+Description="Only shades will appear during the game, watch your step. Made by YoYoBatty"
+
+[KFTeamDRF]
+TeamName="DRF"
+
+[KFVetBerserker]
+VeterancyName="Berserker"
+VeterancyDescription="|BERSERKER||Double damage for all melee weapons|+30% refire speed for all melee weapons|+20% movement speed adjustment when using a melee weapon|+40% resistance to all forms of damage + 80% resistance to vomit damage + 60% resistance to siren scream damage + 25% better armour|Resistance to escape from clot's grabbing"
+VeterancyRequirement="|REQUIREMENTS:||- Deal 10,000 damage with melee weapons"
+
+[KFVetColonel]
+VeterancyName="Colonel"
+VeterancyDescription="|Colonel ||+Gives all perk bonuses on steroids"
+VeterancyRequirement="|REQUIREMENTS:||- None"
+
+[KFVetCommando]
+VeterancyName="Commando"
+VeterancyDescription="|COMMANDO ||+60% damage with 'Bullpup' weapon|-40% recoil/spread with 'Bullpup' weapon|-10% recoil/spread with all other weapons|+35% faster reloading with all weapons|+15% Faster firing with 'Bullpup' weapon|+25% extra ammo and mag capacity with Bullpup|Bullpup rounds go on through the first specimen they hit|10% damage resistance vs Stalkers and Crawlers|Enemy health conditions appear on HUD|Automatically reveal cloaked 'Stalkers' in an AOE|+65% reduction in recoil movement penalty"
+VeterancyRequirement="|REQUIREMENTS:||- Kill at least 20 stalkers|- Deal 10,000 damage with 'Bullpup'"
+
+[KFVetEarnedMessage]
+EarnedString="You have qualified for %v !"
+
+[KFVetFieldMedic]
+VeterancyName="Field Medic"
+VeterancyDescription="|MEDIC ||+150% recharge rate with med-syringe|+100% potency of medical injections|+25% player movement speed|+50% reduction in recoil movement penalty|-75% damage from bloat bile|-50% damage from siren scream|-20% damage taken from all damage types|+75% better armour|Healing grenades"
+VeterancyRequirement="|REQUIREMENTS:||- Heal at least 1,000 hitpoints on your team-mates"
+
+[KFVetFirebug]
+VeterancyName="Firebug"
+VeterancyDescription="|FIREBUG ||Grenades become Incendiary|Immunity to burn damage |+50% Flamethrower damage|+50% Flamethrower range |+75% more ammo for Flamethrower|Shotgun and Bullpup get fire rounds.|Specimens you set alight are slowed to 65% speed (80% otherwise)."
+VeterancyRequirement="|REQUIREMENTS:||- Deal 20,000 damage with the Flamethrower."
+
+[KFVetSergeant]
+VeterancyName="Sergeant"
+VeterancyDescription="|SERGEANT||+25% recharge rate with med-syringe|+20% heal potency|+15% player movement speed|+25% reduction in recoil movement penalty|+20% resistance to all damage|+20% damage to all weapons|+20% headshot damage multiplier|-15% recoil/spread for all weapons|+15% faster reload speed|+15% welding speed|+25% better armour|+3 additional carry slots|+15% extra ammo for all weapons"
+VeterancyRequirement="|REQUIREMENTS:||- Win at least 10 games|- Play at least 50 games"
+
+[KFVetSharpshooter]
+VeterancyName="Sharpshooter"
+VeterancyDescription="|SHARPSHOOTER ||+50% increased damage with Winchester / Crossbow / Pistols|+25% Ammo for Winchester / Crossbow / Pistols|+50% Faster reloading with Winchester / Crossbow / Pistols|+40% greater headshot damage with all weapons|-75% recoil and spread with Winchester / Crossbow / Pistols|+50% Faster shooting with Winchester / Crossbow"
+VeterancyRequirement="|REQUIREMENTS:||- Make at least 50 headshot kills using ranged weapons(Winchester / Crossbow)."
+
+[KFVetSupportSpec]
+VeterancyName="Support Specialist"
+VeterancyDescription="|SUPPORT ||+7 max carry weight|+150% faster welding / unwelding with welder tool.|Doubled frag grenade capacity |+25% max ammo capacity with Shotgun / Hunting Shotgun / LAW |+50% extra shotgun and grenade damage|+10% extra LAW damage|+80% better shotgun penetration|-40% damage from your own grenades and LAW|+25% less spread from shotguns|+25% faster Shotgun fire rate|+50% faster Shotgun reload speed"
+VeterancyRequirement="|REQUIREMENTS:||- Weld at least 2,000 hitpoints|- Make at least 60 kills with power weapons (HandCannon, Shotgun,...)"
+
+[KFWeapon]
+Description="This is a very generic weapon."
+
+[KFZombiesGameType]
+GameName="Zombies"
+Description="Survive round after round: earn dosh, repair the barricades, buy weapons off the walls and perks from the machines."
+
+[KeyCard]
+PickupMessage="you got the sector-b keycard"
+
+[KeyCardA]
+PickupMessage="you got the power core keycard"
+
+[KeyCardB]
+PickupMessage="you found a projector disk"
+
+[KeyCardFinal]
+PickupMessage="you found the Test Labs keycard"
+
+[Knife]
+Description="Military Combat Knife"
+ItemName="Knife"
+
+[KnifePickup]
+PickupMessage="You got the Kitchen Knife."
+
+[L85AmmoPickup]
+PickupMessage="Found (2) Magazines (5.56 NATO)"
+
+[LAW]
+Description="The Light Anti Tank Weapon is, as its name suggests, a military grade heavy weapons platform designed to disable or outright destroy armored vehicles."
+ItemName="L.A.W"
+
+[LAWAmmo]
+ItemName="L.A.W Rockets"
+
+[LAWAmmoPickup]
+PickupMessage="HEAT Rockets"
+
+[LAWPickup]
+PickupMessage="You got the L.A.W."
+
+[LAWSuperAmmoPickup]
+PickupMessage="SuperLawAmmoPickup"
+
+[MPistolAmmo]
+ItemName="9mm bullets"
+
+[MachinePistol]
+Description="A fully automatic 9mm pistol.."
+ItemName="Machine-Pistol"
+
+[MachinePistolPickup]
+PickupMessage="You got the Machine Pistol"
+
+[MountedCal]
+VehiclePositionString="Manning a .50Cal Heavy"
+VehicleNameString=".50Cal Heavy"
+
+[MountedCalAmmo]
+ItemName="50 Cal Ammo"
+
+[MountedCalWeapon]
+ItemName="Turret weapon"
+
+[MutMachinePistols]
+FriendlyName="Machine Pistols"
+Description="All the semi-auto 9mms in Killing Floor are replaced with fully automatic counterparts. "
+
+[NoKarmaMut]
+FriendlyName="No Karma"
+Description="Removes the physics props (bins, barrels, chairs). Recommended for Versus: props can push and trap bodies."
+
+[NoTraderMut]
+FriendlyName="No Trader"
+Description="Trader doors stay shut the entire game."
+
+[PhaseAmmo]
+ItemName="Phase rounds"
+
+[PhaseRifle]
+Description="A Horzine rifle on a Winchester's frame. Its shot passes through walls and through everything behind them, and its sights show what is there."
+ItemName="Phase Rifle"
+
+[PhaseRiflePickup]
+PickupMessage="You got the Phase Rifle!"
+
+[PlaceCalAmmo]
+ItemName="a placeable 50 cal gun"
+
+[PlaceCalPickup]
+PickupMessage="you got the .50 Cal Heavy"
+
+[PlaceCalWeapon]
+Description=".50 calibre action express handgun. This is about as big and nasty as personal weapons are going to get. But with a 7 round magazine, it should be used conservatively.  "
+ItemName="Press [FIRE] to deploy "
+
+[PlaceMineAmmo]
+ItemName="You picked up a mine."
+
+[PlaceMinePickup]
+PickupMessage="You got some mines."
+
+[PlaceMineWeapon]
+Description="a mine. "
+ItemName="Press [FIRE] to drop"
+
+[Railgun]
+Description="A Horzine prototype railgun on a Bullpup's frame. Each slug goes through everything in its line to the wall."
+ItemName="Railgun"
+
+[RailgunAmmo]
+ItemName="Rail slugs"
+
+[RailgunPickup]
+PickupMessage="You got the Railgun"
+
+[Revolver]
+Description="A six-shot .44 magnum revolver with a six-inch barrel. Slow to load and hard to hold down, it hits like a train and keeps going."
+ItemName="Magnum Revolver"
+
+[RevolverAmmo]
+ItemName=".44 Magnum rounds"
+
+[RevolverAmmoPickup]
+PickupMessage="Rounds (.44 Magnum)"
+
+[RevolverPickup]
+PickupMessage="You got the Magnum Revolver"
+
+[SPECIESZombie]
+SpeciesName="Zombie"
+
+[Shotgun]
+Description="A rugged tactical pump action shotgun common to police divisions the world over. It accepts a maximum of 8 shells and can fire in rapid succession. "
+ItemName="Shotgun"
+
+[ShotgunAmmoPickup]
+PickupMessage="12-Gauge Shells"
+
+[ShotgunModeSwitchMessage]
+SwitchMessage[0]="Switched to explosive shells."
+SwitchMessage[1]="Switched to regular shells."
+SwitchMessage[2]="No explosive shells loaded."
+
+[ShotgunPickup]
+PickupMessage="You got the Shotgun."
+
+[ShotgunSuperAmmoPickup]
+PickupMessage="ShotgunSuperAmmoPickup"
+
+[Single]
+Description="A 9mm Pistol"
+ItemName="9mm Tactical"
+
+[SingleAmmo]
+ItemName="9mm bullets"
+
+[SingleAmmoPickup]
+PickupMessage="Rounds (9mm)"
+
+[SinglePickup]
+PickupMessage="You got the 9mm handgun"
+
+[SingularityAmmo]
+ItemName="Singularity Grenades"
+
+[SingularityFrag]
+Description="A Horzine containment charge. Where it lands a small black hole opens for a few seconds and takes everything in sight with it."
+ItemName="Singularity Grenades"
+
+[SingularityFragPickup]
+PickupMessage="You got the Singularity Grenades!"
+
+[SirenScreamDamage]
+DeathString="%o had their ears busted by %k."
+FemaleSuicide="%o's ears popped."
+MaleSuicide="%o's ears popped."
+
+[SludgeAmmo]
+ItemName="Sludge"
+
+[SludgeThrower]
+Description="A flamethrower with the igniter taken out. It lays a thick cold sludge that specimens wade and slip in, and that goes up with anything that lights it."
+ItemName="Sludge Thrower"
+
+[SludgeThrowerPickup]
+PickupMessage="You got the Sludge Thrower!"
+
+[StunAmmo]
+ItemName="A Concussion Grenade"
+
+[StunAmmoPickup]
+PickupMessage="Found some Concussion Grenades"
+
+[StunNade]
+Description="the Concussion grenade does very little damage to enemies, but will stun any foes in the explosion AOE for a brief period of time."
+ItemName="Concussion Grenade"
+
+[StunNadePickup]
+PickupMessage="You got the Concussion Grenades"
+
+[Sunspot]
+Description="A 9mm rebuilt round a Horzine plasma cell. Its shot is slow, and bursts on what it meets."
+ItemName="Sunspot"
+
+[SunspotAmmo]
+ItemName="Sunspot cells"
+
+[SunspotPickup]
+PickupMessage="You got the Sunspot!"
+
+[Syringe]
+ItemName="Med-Syringe"
+
+[SyringeAmmo]
+ItemName="Med-Syringe drugs"
+
+[SyringePickup]
+PickupMessage="You got the Med-Syringe."
+
+[TwinLaserAmmo]
+ItemName="Laser cells"
+
+[TwinLasers]
+Description="Two cutting lasers on a pair of 9mm frames. Their beams cut clean through flesh and seal what they cut, and they must vent when they are full of heat."
+ItemName="Twin Lasers"
+
+[TwinLasersPickup]
+PickupMessage="You got the Twin Lasers!"
+
+[Vest]
+PickupMessage="You found a Kevlar Assault Vest"
+
+[Welder]
+ItemName="Welder"
+
+[WelderAmmo]
+ItemName="Welder Fuel.."
+
+[WelderPickup]
+PickupMessage="You got the Welder."
+
+[Winchester]
+Description="A rugged and reliable single-shot rifle.  "
+ItemName="Winchester"
+
+[WinchesterAmmo]
+ItemName="Winchester bullets"
+
+[WinchesterAmmoPickup]
+PickupMessage=".44 rounds"
+
+[WinchesterPickup]
+PickupMessage="You got the Winchester Rifle"
+
+[WinchesterSuperAmmoPickup]
+PickupMessage="WinchesterSuperAmmoPickup"
+
+[ZombieMeleeDamage]
+DeathString="%o was eaten by %k."
+FemaleSuicide="%o ate herself."
+MaleSuicide="%o ate himself."
+
+[KFRulesMutator]
+FriendlyName="KF server rules"
+Description="(the game adds it for the server rules)"

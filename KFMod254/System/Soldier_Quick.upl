@@ -1,0 +1,4 @@
+[Public]
+Player=(DefaultName="Soldier_Quick",Race="DRF",Mesh=KFSoldiers.Quick,species=KFmod.SoldierSpecies,BodySkin=KFCharacters.QuickSkin,FaceSkin=KFCharacters.QuickSkin,Portrait=KFPortraits.QuickPortrait,Text="DRF Soldier with Alex Quick skin",Sex=Male,Accuracy=+2.0,Aggressiveness=+1.0,StrafingAbility=+2.0,CombatStyle=+1,Tactics=+2.5,FavoriteWeapon=XWeapons.RocketLauncher,Ragdoll="",Skeleton=KFSoldiers.Soldier,Menu="SP",BotUse=1)
+
+

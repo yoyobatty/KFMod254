@@ -1,0 +1,69 @@
+[FleshPoundBoss]
+MenuName="Flesh Pound Boss"
+
+[KFMutMarco]
+FriendlyName="Marco Mode!"
+Description="omgwtflolol"
+
+[MonsterAIManager]
+FriendlyName="Add scary Fleshpound"
+Description="Spawns a Fleshpound monster that hunts players in the level."
+
+[MonsterFP]
+MenuName="Monster"
+
+[ZombieBloat]
+MenuName="Bloat"
+
+[ZombieBoss]
+MenuName="Patriarch"
+
+[ZombieClot]
+MenuName="Clot"
+
+[ZombieClotFriend]
+MenuName="Clot Friendly"
+
+[ZombieCrawler]
+MenuName="Crawler"
+
+[ZombieFleshPound]
+MenuName="Flesh Pound"
+
+[ZombieFleshPoundRange]
+MenuName="Flesh Pound Chaingunner"
+
+[ZombieGorefast]
+MenuName="Gorefast"
+
+[ZombieScrake]
+MenuName="Scrake"
+
+[ZombieShade]
+MenuName="Shade"
+
+[ZombieSiren]
+MenuName="Siren"
+
+[ZombieSoldier]
+MenuName="Infected Soldier"
+
+[ZombieStalker]
+MenuName="Stalker"
+
+[ZombieWretch]
+MenuName="Wretch"
+
+[DamTypeBossChaingun]
+DeathString="%o was gunned down by %k."
+FemaleSuicide="%o shot herself."
+MaleSuicide="%o shot himself."
+
+[ZombieAbomination]
+MenuName="Abomination"
+
+[ZombieKingFleshpound]
+MenuName="King Fleshpound"
+
+[ZombieQuarterPound]
+MenuName="Quarter Pound"

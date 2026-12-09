@@ -1,0 +1,4 @@
+[Public]
+Player=(DefaultName="Soldier_Masterson",Race="DRF",Mesh=KFSoldiers.Masterson,species=KFmod.SoldierSpecies,BodySkin=KFCharacters.Masterson,FaceSkin=KFCharacters.Masterson,Portrait=KFPortraits.MastersonPortrait,Text="When a DRF specialist infiltrated the Horzine biotics laboratory and killed the Masterson clone, that was the last anyone thought they would see of the man. Ironically , it was weeks later that another team found a working incubator in the derelict lab with his genetic footprint. The result was a fully functional clone, who now aids the DRF in putting down the remaining failed specimens. ",Sex=Male,Accuracy=+2.0,Aggressiveness=+1.0,StrafingAbility=+2.0,CombatStyle=-1,Tactics=+2.5,FavoriteWeapon=XWeapons.RocketLauncher,Ragdoll="",Skeleton=KFSoldiers.Soldier,Menu="SP",BotUse=1)
+
+

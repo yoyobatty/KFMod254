@@ -1,0 +1,87 @@
+# KFMod254 server rules: how to set them
+
+In the host and solo menus, the Game Rules tab (with View Advanced Options ticked) has one "Server rules" row below
+the game's own settings; its button says the rule set in a few words and opens the rules page: preset cards, the
+categories (Economy, Trader, Loadout, Specimens, Waves, Boss, Players, Rewards, Elites, Fun, Feedback, Cash sharing,
+Variety), each setting with its own control (sliders in percent, checklists of guns and specimens), what differs from
+Classic marked, and what players will read. The preset vote is on the host menu's Server Rules tab. Web admin lists
+every setting. They work in all four modes (Survival, Endless, Zombies, Versus).
+They are saved in `KFServerRules.ini` in the game's own System folder (`...\Unreal Tournament 2004\System`, next to
+`KFStats.ini`), section `[KFMod.KFServerRules]`. With nothing set, the game plays as it did before.
+
+Order they are applied in: the ini, then the preset (the vote's pick, else `?Preset=` on the URL, else `Preset=`), then
+the map's `MapRules` line, then settings given one by one on the URL (`?KillCashScale=2?BannedWeapons=LAW,BFG`, any
+setting in the table but `Preset`), then the URL's `?RulesSet=Name=Value;Name=Value`, then the random rolls. URL values
+last for that match only and are not saved to the ini.
+
+## The settings (default in brackets)
+
+| Group | Setting | What it does |
+|---|---|---|
+| Economy | bTraderUpgrades [True] | the trader sells upgrades and variants of owned guns (bots too) |
+| | UpgradePriceScale, VariantPriceScale [1] | price of a gun's own upgrade / of a variant (BFG, Void axe...) |
+| | DisabledVariants [""] | variants not sold: `AxeVoid,BFG` |
+| | KillCashScale, WaveBonusScale [1] | kill cash; the team pool shared at a wave's end |
+| | SellBackShare [0.75] | share of the price a sale gives back |
+| | WeaponPriceScale, AmmoPriceScale, ArmourPriceScale [1] | prices on top of the difficulty's |
+| Trader | FirstCountdown, TraderTime [-1 = the game's countdown] | seconds before wave 1 / of every later break |
+| | bTraderAlwaysOpen [False] | buying during waves too |
+| | TraderClosedEvery [0 = never] | the trader is shut on every Nth break |
+| | bBuyAnywhere [False] | in a break, buy anywhere: console command `Trade` |
+| Loadout | StartingWeapons [""] | the kit, e.g. `KFMod.Knife,KFMod.Deagle,KFMod.Syringe,KFMod.Welder` |
+| | PerkWeapons (ini list) | `PerkWeapons=Sharpshooter:KFMod.Crossbow` extra kit for a perk |
+| | BannedWeapons [""] | guns kept off the trader and the floor: `LAW,BFG` |
+| | AllowedWeapons [""] | only these guns (syringe, welder, armour, first aid always allowed) |
+| | CarryWeight [15], SupportCarryBonus [7] | carry weight, and the Support Specialist's extra |
+| Specimens | SpecimenHealthScale, SpecimenDamageScale, SpecimenSpeedScale, HeadHealthScale [1] | every specimen |
+| | SpecimenRules (ini list) | `SpecimenRules=ZombieFleshPound:Health=1.5,Damage=1.2,Speed=1.1,Head=1.0` |
+| Waves | WaveSizeScale, SpawnRateScale [1] | specimens in a wave; how fast squads come |
+| | SpecialMix [""] | chance a squad gets one more: `FleshPound=0.1,Siren=0.2,Scrake=0.1` |
+| | FakeCountSize, FakeCountHealth, FakeCountSpawn [0] | waves / health / spawn speed as for N players (Killing Floor 2 CD style) |
+| | SpawnCycle [""] | a named squad list from `SpawnCycles` (built in: EarlyFP, NoStalkers) |
+| Boss | BossHealthScale [1] | the boss's health (which boss: the game's own EndGameBossClass, "End game boss" on the Game Rules tab: Patriarch, King Fleshpound, Abomination) |
+| | EndlessBossEvery [10], EndlessSpecialEvery [5] | Endless boss and special waves |
+| | EndlessSpecialThemes [""] | `Siren,Shade,Crawler,FleshPound,ScrakeClot` |
+| | RampFrom [0], RampHealth, RampDamage, RampSize [0] | Endless and Zombies: added a wave past RampFrom |
+| Players | PlayerHealthScaling [0.25], BotsCountAs [0.5] | specimen health per extra player; a bot's share |
+| | LivesPerMatch [0 = back every wave]; BotSkill [-1 = 9] | |
+| Rewards | HeadshotStreakCash [0], HeadshotStreakLength [5], NoDeathWaveCash [0], SaveCash [0] | |
+| Elites | EliteChance [0], EliteAffixes, EliteSpecimens, bEliteBosses, EliteHealthScale [1.5], EliteCashScale [2] | affixes Fast, Armoured, Regenerating, Explosive, Enraged; a coloured glow |
+| Mutators | VampireShare [0], RegenPerSecond [0], bLowGravity, bBigHeads, bOneShotHeadshots | |
+| Feedback | bAllowDamageNumbers [True]; bHitSounds, bStreakMessages, bEndStats [False] | damage numbers (the old name bDamageNumbers still sets it); players can turn hit sounds and damage numbers off: `ToggleHitSounds`, `ToggleDamageNumbers` or Show damage dealt in Settings > Game |
+| Cash sharing | bCashToss [True], TossLimitPerWave [0], CashSplit [0 equally, 1 by kills, 2 no pool] | |
+| Variance | WaveModChance [0], WaveMods [""] | wave modifiers: Fast, Sirens, LowGravity, NoTrader, Headshots, Darkness, BigHeads, ClotRush, FleshpoundParade, NoHealing |
+| | Preset ["Classic"] | built in: Classic, Hardcore, Arcade, MeleeOnly, PistolsOnly, BigSpender |
+| | bPresetVote [False] | at a match's end players vote the next preset: `VotePreset Name` |
+
+Game settings a preset may also set: StartingCash, MinRespawnCash, FinalWave, GameDifficulty, MaxZombiesOnce (32
+stays the default), EndGameBossClass, bUseEndGameBoss, FriendlyFireScale, InitialCountDownValue, bPerksEnabled,
+SwarmStrength, WaveStartSpawnPeriod.
+
+## During a match: the admin panel
+
+A logged-in admin (AdminLogin) or the host of a solo or listen game can change the rules of the match being played:
+the admin panel (key J, or the Esc menu's Admin panel button) has a "Rules (live)" button that opens the rules page with
+the match's own values. OK changes only what was changed there, at once, and says it in chat ("Admin Name changed the
+rules: Kill cash: 1.5"). Rules marked "(next wave)" take effect from the next wave. A value that doesn't fit its setting
+is skipped and named. Live changes last for that match only: the ini is not changed.
+
+## Examples (KFServerRules.ini)
+
+```ini
+[KFMod.KFServerRules]
+Preset=Classic
+MapRules=(Map="KF-Offices",Set="TraderTime=45;KillCashScale=1.25")
+Rolls=(Setting="KillCashScale",Min=0.8,Max=1.5)
+SpecimenRules=ZombieFleshPound:Health=1.5
+
+[Speedy KFServerRulePreset]
+Set=SpecimenSpeedScale=1.4
+Set=WaveModChance=0.3
+```
+
+## Players see it
+
+- The server browser's details: the preset, trader upgrades on/off, the modifier chance, every changed rule, the rolls.
+- A chat block at the match's start (and for a late joiner) with the rules that differ from Classic.
+- Each wave modifier on the HUD and in chat as it starts; a shut trader on the HUD.

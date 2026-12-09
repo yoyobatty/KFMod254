@@ -1,0 +1,15 @@
+--------------------------------------------
+-	Faked Players 0.1 Mutator	   -
+--------------------------------------------
+
+1. Installation
+2. Usage
+
+1. Installation
+
+Copy KFFakedPlayers.ucl and KFFakedPlayers.u to your Killing Floor \System directory.
+
+2. Usage
+
+Enable "Faked Players" in Mutator Tab when hosting a game.
+Click "Configure Mutators" to set the minimal number of players (Real players + Faked players).

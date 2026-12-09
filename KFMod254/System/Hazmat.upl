@@ -1,0 +1,4 @@
+[Public]
+Player=(DefaultName="Hazmat",Race="DRF",Mesh=KFSoldiers.Hazmat,species=KFmod.SoldierSpecies,BodySkin=KFCharacters.CombinerHazmat,FaceSkin=KFCharacters.HazmatVisorShader,Portrait=KFPortraits.HazmatPortrait,Text="Former Horzine employee. These shadowy men were behind research and development at the Horzine Biotics laboratory. ",Sex=Male,Accuracy=+2.0,Aggressiveness=+1.0,StrafingAbility=+2.0,CombatStyle=-1,Tactics=+2.5,FavoriteWeapon=XWeapons.RocketLauncher,Ragdoll="",Skeleton=KFSoldiers.Hazmat,Menu="SP",BotUse=1)
+
+

@@ -1,0 +1,473 @@
+KFMod 2.54 - Killing Floor for Unreal Tournament 2004
+Build of 2026-12-09
+
+
+WHAT YOU NEED
+
+- Unreal Tournament 2004 with the Editor's Choice Edition bonus content. The Steam version and
+  the Editor's Choice and DVD editions all have it.
+- Patch 3369, or the OldUnreal community patch.
+
+
+INSTALLING
+
+Extract the archive into your UT2004 folder, so that the KFMod254 folder sits next to UT2004's
+own System folder. For example:
+
+    C:\UT2004\KFMod254\
+
+Do not move anything out of the KFMod254 folder.
+
+
+PLAYING
+
+Run "Play KF.bat" in the KFMod254 folder.
+
+Game types:
+- Killing Floor: survive the waves with your squad and buy gear from the trader between them.
+- Endless Killing Floor: waves without end, with holdout rounds, power-ups and glory kills. The
+  trader is always open.
+- Zombies: rounds with points, barricades, wall weapons, perk machines and a weapon crate.
+  Play it on KF-ManorZombies.
+- Story: the KFS-CrashSP story map.
+- Team VS KF: two halves, with the teams swapping between survivors and specimens. The higher
+  squad score wins.
+
+Maps: KF-BioticsLab, KF-Manor, KF-Offices, KF-WestLondon, KF-ManorZombies and KFS-CrashSP.
+
+
+GRAPHICS OPTIONS
+
+Settings > Display has five Killing Floor options: Bloom, Hit Blur, Vivid Colours, Shadowed
+Flashlight and Muzzle Flash Light. They need the Direct3D renderer (Direct3D 9, or Direct3D 8
+on the original 3369 patch). With OpenGL they turn themselves off and the game looks as it
+always has.
+
+Settings > Game has the Gore Level: Extreme, Normal, Reduced or None.
+
+
+RUNNING A SERVER
+
+KFServer.bat in the KFMod254 folder starts a dedicated server on KF-BioticsLab with five bots.
+Change the map name in it to start on another map.
+
+To add bots as an administrator:
+
+1. Start the game once, then open KFMod254.ini in the KFMod254\System folder.
+2. In the [Engine.GameReplicationInfo] section, set the server name and AdminName.
+3. In the [UWeb.WebServer] section, set bEnabled to True.
+4. In the [Engine.AccessControl] section, set AdminPassword.
+5. Save the file and start the server.
+
+In the game, open the console with ~ and type:  AdminLogin YourAdminName YourPassword
+The bot controls in the lobby then become available, and so does the admin panel: press J (Admin
+Panel in the controls menu) or the Admin panel button in the Esc menu. The host of a solo or
+listen game has it too. Everything done with it is said in chat to everyone.
+
+Server rules: prices, the trader, the starting kit, banned guns, specimen health and speed, wave
+size, the boss, rewards, elite specimens, wave modifiers and more. Set them on the rules page (the
+Server rules row of the host or solo menu's Game Rules tab, with View Advanced Options ticked), in
+web admin, or on the server's command line, for
+example  KF-BioticsLab?Game=KFMod.KFGameType?KillCashScale=2?BannedWeapons=LAW . ServerRules.txt
+lists every setting. With nothing set the game plays as before.
+
+
+WHAT'S NEW IN THIS BUILD
+
+- Admin panel: Revive brings a dead player back during a wave, at a player start or next to the
+  team, with the starting gear or with the gear they died with (their dropped guns go away).
+- Smaller magazines: Bullpup 30, Machine-Pistol 15 (a pair 30), and the Deagle and Shotgun hold 7 plus one
+  in the chamber. Ammo costs about the same per round as before.
+- Upgraded guns keep the right hands and sleeves, and an aimed gun rests in its aimed pose.
+- Fixed bot script errors in the log on servers running the original 3369 patch.
+- Hit sounds (the server's "Hit sounds" setting): UT2004's own flesh hit sound for a hit, a bit
+  higher on a head hit, and a bone crunch for a kill, instead of a beep.
+- Bots get clear of their own grenades better: with a wall behind them they step to the side,
+  and they don't walk back into the fight until it has gone off. They hurt themselves with their
+  own frags about half as much. A short lob is thrown at the right speed now.
+- A prop dropped on a Versus specimen no longer carries it up on top of the prop.
+- No more "Pawndied while dead" and voice warnings in the log when a player leaves.
+
+Earlier in 2026-12-08's build:
+- Physics props feel like Garry's Mod: walk into a prop to push it, slower the heavier it is.
+  Light props: Use picks one up and holds it in front of you, Fire throws it, Use again or
+  right click drops it. Props don't hurt anyone they hit.
+- Big specimens (Scrake, Fleshpound, Patriarch) shove props out of their way by walking. Small
+  ones kick a prop aside when it blocks them for a moment, so a pile of props won't hold a wave.
+- Doors push props out of their way when they open or close, instead of shutting through them.
+- Online, a prop you hold now sits steady in front of you instead of shaking, and it stops at
+  walls and doors instead of going through them. Fire with a prop in hand only throws it, it no
+  longer fires your gun too. Props other players move look smoother too.
+
+- New gun models from a community member (Animations\KFWeaponModels_New.ukx): Bullpup,
+  Shotgun, Winchester, Crossbow and Hunting Shotgun, with new arms and animations. The Shotgun and
+  Winchester have new floor models too.
+- Shotgun and Winchester load a shell at a time with their own start, shell and end moves.
+- Bullpup: a quicker reload when a round is still chambered, and the long one (charging handle)
+  when empty.
+- Shotgun: right click aims down the sights now, like the Winchester: quick to raise, zoomed in,
+  and steady when you walk aimed.
+- Crossbow: a new scope view, remade by a community member.
+
+Earlier in 2026-12-07's build:
+- Welder and Med-Syringe are in slot 5 now (was 6). Pressing 5 brings the Syringe first, then
+  the Welder.
+- Trader: an upgraded grenade or knife (Singularity, Disco, Boomerang Blade and the rest) has a
+  REVERT button that turns it back into the plain one for the same share of its price a sale
+  gives. The plain one no longer shows on the shop list while you hold its upgrade.
+- F2 chat (InGameChat) shows the chat again; the lobby's chat box had taken its lines.
+- Scoreboard: dead players keep their ping, PPH and time. The spectator line leaves out WebAdmin
+  and demo recorders, and sits small and gray under the rows on the right.
+- A spectator can join from the lobby (goes into the lobby) and once the game is over (plays from
+  the next map).
+- ShowDebug no longer draws the head hit spheres in online games.
+- Versus: the heavy specimen (Fleshpound, Scrake) now has 45 seconds to hurt a survivor before
+  the AI takes it over (was 20).
+- Versus: the patience bar no longer shows on a player's next specimen (a Crawler, say) after
+  their Fleshpound or Scrake died.
+- The archives no longer carry the UnrealScript source files (.uc); the game needs only the
+  packages in System.
+- Spreading fire costs a little less: the scorch and glow on burning walls update 20 times a
+  second instead of every frame, and fully dark patches are no longer drawn.
+- Bots no longer walk back and forth by their post when no specimen has come for a while. With
+  you leading they stay where you hold; in a squad a bot leads they go and find the last
+  specimens and keep going until they meet one.
+- Bots no longer buy the Crossbow's Stinger upgrade (its bolts burst on them too often). They
+  keep fighting the Patriarch with the plain Crossbow.
+
+Earlier in 2026-12-06's build:
+- 9mm Pistol, Dual 9mms and Handcannon: an empty pistol no longer shows a round in its open
+  breach. After the last shot the slide locks back on an empty chamber, and in an empty reload
+  the next round shows only once the fresh magazine comes up, riding on top of it as it goes in.
+- Spreading fire: twice as fast at every stage. Walls, wood and furniture catch sooner, flames
+  race up the walls and across the ceiling, and a room goes up in about 7 seconds (was about 15);
+  each patch also burns out sooner, so a room's fire is over in about half a minute. It still
+  spreads only a room or two from where it started. The flamethrower's puddles and vapour and
+  burning specimens play as before; a fire nade's hit now lights a plain wall at once.
+- Magnum Revolver: a new first-person model of KFMod254's own, a six-inch revolver in worn blued
+  steel with a black rubber grip, held in both hands. The hammer falls and cocks, the cylinder
+  turns a chamber with each shot, and the reload swings the cylinder out, punches the empties out
+  and loads all six from a speedloader with the open chambers turned toward you.
+- Versus: the survivor bots no longer hit specimen players with nearly every shot. KF's guns gave
+  the bots no aim error at all, whatever their skill (9 shots in 10 hit, 3 in 4 on the head, even
+  from far off); against a specimen player they now aim as a skill-5 player would, missing high and
+  low as well as to the side: about half their shots hit, a quarter on the head. AI specimens are
+  aimed at as before, in every mode. Server setting: Bot aim at specimen players (5; 0: as before).
+- Versus: a specimen player's specimen has twice the health (the Fleshpound and the Scrake keep
+  theirs), and its head 1.5 times that. With the bots' new aim about 40% of their lives hurt a
+  survivor over a match: more against early-wave pistols, fewer against late-wave rifles (was
+  about 25%). Server setting: Specimen player health (2).
+- Versus: a specimen player already knocked over is not knocked over again by the next blow: two
+  knife hits in a row held them on the floor for nearly 3 seconds.
+- Versus: a specimen player's head is no longer an easy one-shot. It has 1.5 times the health it
+  had, and a head hit on a player's specimen does at most 1.25 times a body hit, whatever the gun
+  or perk (it was up to 4 times). The heavy specimen (Fleshpound, Scrake) keeps its weak head.
+- Versus: the bot specimens rise close to the survivors, out of their sight, facing them (400 to
+  800 units away, as a specimen player's ghost can; up to 1600 when the survivors can see all of
+  that), instead of in the map's far spawn areas.
+- Every mode online: an AI Fleshpound in a rage hits with its rage blow, as in single player (it
+  kept its normal blows and spin on servers).
+- A thrown or knocked prop no longer lifts a body up a wall or swings its view round when it
+  hits someone standing against a wall, nor carries up someone standing on it. For Versus the
+  No Karma mutator is recommended: it removes the physics props, which can push and trap bodies.
+- Zombies: with 2 or more players the early rounds come faster and bigger: each player past the
+  first adds one specimen to a squad and makes squads come 20% sooner. Solo is unchanged.
+- Every mode: no specimen rises where a survivor can see it or within 400 units of one (about
+  half rose in sight in the Zombies rounds); it rises a little further on, out of sight.
+- Zombies: power-ups spread out (never two within one pick-up's reach) and float at the same
+  height over open floor everywhere, instead of stacking up on one spot.
+- Zombies: prompts show your Use key ("Press E to buy") instead of [USE].
+- Zombies: when you are downed you get your pistol and can shoot (the best pistol you carry), and
+  the seconds left show at the end of the bleed-out bar. Once revived your gun comes back.
+- Guns: every gun model is smoother and sharper, with the stock look kept. Round parts (barrels,
+  tubes, scopes, grips, handles) have twice the sides; every gun texture has twice the detail and
+  the gloves and arms four times, with the same colours and metal shine. Edges that drew black
+  lines or smeared streaks now show the paint next to them, and the Deagle's rear sight is no
+  longer see-through.
+- The mine you carry and the 50 Cal no longer draw a pale green placeholder texture, and the
+  50 Cal's hands wear the standard gloves.
+- Guns lying on the floor use the same sharper textures as the guns in your hands.
+- New files KFGunModelsTex.u and KFGunModels.u in KFMod254\System (servers send them to players
+  who join, about 45 MB).
+- Versus: the lobby lists the players by team, with the side each team plays first ("Team A
+  (Survivors first)"), and has a Switch Team button. When the match begins, teams two or more
+  players apart are evened out.
+- Versus: when you are killed, the view turns to your killer for 3 seconds: "Killed by Name: 54
+  health" (a survivor's health then), "Killed by Name (Gorefast)" or "Killed by a Gorefast".
+- Versus: after the second half, a table shows each player's kills, damage, head kills and deaths
+  as a survivor, and damage, kills, specials used and time alive as a specimen, with the best of
+  the match.
+- Zombies and every KF mode: specimens no longer stop rising for the rest of a round when the team
+  holds still in sight of the only other open spawn area (KF-ManorZombies' start).
+- Versus: bot specimens fill the specimen side while it has fewer players than the survivors. Each
+  empty place is an AI specimen of the kinds players rise as, with half again a wave specimen's
+  health; it rises with the wave and again 8 seconds after it dies, until the wave ends, and does
+  not count towards the wave. Specimen players see them in their team list ("Bot Gorefast").
+  Server setting: Bot specimens (on).
+
+Earlier in 2026-12-05's build:
+- Versus: every specimen has a special on Alt-Fire with a rest after it, shown at the bottom right
+  (a red bar while it runs, the seconds left while it rests, "ready" when it is back): Clot grab,
+  Crawler and Shade pounce (Jump is a long leap), Stalker shroud, Gorefast sprint, Bloat bile,
+  Siren scream, Wretch frenzy, Fleshpound rage, Scrake charge.
+- Versus: a player specimen's head holds three quarters of its health, so one head shot no longer
+  takes a fresh specimen out. The half ends after the last survivor's death without errors, a
+  ghost can rise no closer than 400 units to a survivor, and a pounce rises no higher than a jump.
+- Survivors and specimens no longer get stuck inside physics props (chairs, pews, bins, drums) that
+  fall on them, are thrown at them or that they walk into: the prop lets them walk out.
+- Versus: Crawlers and Shades walk out of piles of small things (the skulls before the altar) where
+  they stood stuck with forward held, and their view no longer turns by itself after brushing a
+  fallen pew.
+- Sergeant Masterson, the campaign's last fight, shoots while he charges at you (a typo kept his
+  gun quiet then), and when he loses sight of you he may fire at the spot you hid at. He and the
+  campaign's other soldiers no longer put errors in the log (their AI read them as specimens).
+- The Patriarch's blood and smoke from blasts sit on his body (they went to a bone he hasn't got).
+- A dropped mine tells only players "Press USE key to pick up"; a specimen walking onto one no
+  longer puts an error in the log.
+- The Endless cheat Pace takes both speeds: Pace 300 700 (the second number was always lost).
+- Bots following you stay close without getting in your way. Each keeps a spot of its own round
+  you (they took random spots, some in front of you), steps aside when you walk at it, and no
+  longer jitters or walks back and forth while you stand still. In a doorway they leave the way
+  on past you open.
+- Bots following you fight back the moment their specimen comes back into view, and look where
+  they last saw it.
+- Reloads come in pieces now, like Ballistic Weapons. Reloading a magazine gun with rounds left
+  skips the slide and keeps the round in the chamber, so you end with one more (9mm: 16, not 15)
+  about a quarter second sooner. An empty reload works the slide. The rounds count the moment the
+  magazine clicks in; the gun shoots again when the animation ends.
+- Pistol slides lock back after the last shot and stay back until you reload.
+- The Lever-action and the pump Shotgun load shell by shell. Fire stops the reload and shoots.
+- Lever-action, Crossbow and LAW: the shot and the load after it are two moves. Switch away
+  mid-load and the load is given up; draw the gun again and it loads first.
+- Bots keep loading an empty Lever-action or Shotgun while no specimen is near, and no longer put
+  a gun away halfway through its load.
+- Versus: specimen players get their own screen instead of the survivors' (no cash, armour or ammo):
+  name and health at the bottom left, what Fire, Alt-Fire and Jump do at the bottom right (a bar
+  while a sprint, charge or pounce builds up), the wave and specimens left along the top, and
+  team-mates at the top right.
+- Versus: a specimen's hits now feel like hits: a red X at the centre (bigger for a kill), a
+  flesh-hit sound, a small view kick and the damage number.
+- Versus: specimen vision brightens only dark places (it lit a whole map bright green), under a
+  faint red tint. Survivors behind walls show as red outlines, team-mate specimen players in green.
+  Picking the specimen side in the lobby no longer leaves the screen black until you rise.
+- Versus: Crawlers and Shades step up stairs instead of riding the steps as one wall, roll the view
+  over when they drop off a ceiling (it froze or swung round), keep no more than their run speed
+  when they jump off a wall (it could throw them into the ceiling), and no longer climb survivors or
+  other specimens.
+- Versus: a closed door that is not welded opens for a player's specimen as it does for the AI ones.
+  Welded doors stay shut.
+- Versus: online, half 1 no longer ends the moment it starts when every player picked the specimen
+  side.
+- Zombies and Versus: on servers with a break under 5 seconds the wave number now goes up on the
+  screen and the scoreboard (it showed wave 1 all match).
+- Versus: playing a specimen feels right now. No more being flung into the air off a survivor or a
+  step, getting stuck hovering just above the floor, or lying knocked down for almost 5 seconds
+  (2 now). Your view stays out of bodies and walls, you can't rise inside a loose prop, and a swing
+  holds its ground against a survivor instead of sliding round him.
+- Versus: Crawlers and Shades walk walls properly: no flipping between two close walls, they let
+  go of a spot where they can't move, and they stop at a survivor instead of hopping on him.
+- Versus: switching sides or dying puts you straight into the ghost view (online it sometimes came
+  late), with no "You were killed by" left on screen.
+- Versus: 4 waves a half. Specimen players get their own wave messages ("Wave 2 of 4: hunt them
+  down!") instead of the trader ones, and the half ends after its last wave: no boss wave unless
+  the server turns on bVersusBoss under [KFMonsterVS.VSGame] in KFMod254.ini.
+- Every blood splat now shows. About four in ten never appeared (from shots, melee hits and
+  blasts alike): their size came out below zero, which draws nothing. Expect more blood, in
+  two sizes.
+- Damage numbers: each of your hits shows the health it took, floating up from what you hit. One
+  number a shot, one for a whole shotgun blast, and burning adds up in orange. On by default in
+  every mode; untick Show damage dealt in Settings > Game to hide them.
+- Zombies mode: the round number now sits at the bottom left in dark red, and pulses when a new
+  round begins (it was top right). Chat and the picture of whoever is talking moved up out of
+  its way.
+- Bots no longer blow themselves up with their own grenades near a Siren: her scream sets off
+  any grenade in front of her, so a bot holds its grenade while a Siren close by is screaming
+  or facing it.
+- Bots no longer walk off for crossbow bolts stuck in walls out of their reach, and give up on
+  ammo they can't get to instead of standing under it.
+- Bots fight with the guns they upgraded at the trader: a bot carrying a Deadeye used to fight a
+  quarter of the time with its plain Deagle.
+- The pump Shotgun has new animations: a hard kick that springs back like a real recoil (the push,
+  the muzzle climb and the roll peak one after another), then the gun rolls over for a quick rack
+  slammed home after each shot, held off to the right so it no longer covers the crosshair, and a
+  new draw where the gun swings up and the hand slaps onto the pump. The hands hold the gun
+  properly: the left thumb stays on the pump while racking, no finger sinks into the gun, and the
+  trigger finger lifts off the trigger during the rack. It now reloads a shell at a time, the
+  thumb pushing each one in: fire to stop the reload with what is loaded, and an empty gun gets
+  racked once the shells are in.
+- Props you kick or shoot online now move as smoothly as they do offline: no more jumps or
+  sudden turns when a prop gets knocked about on a server.
+
+Earlier in 2026-12-04's build:
+- Zombies Sprint in Settings > Game: tick it and in every mode your gun drops and tilts while you
+  sprint and bobs harder, as in Zombies mode. It is off unless ticked; Zombies mode always has it.
+- Support Specialist: with the perk the Shotgun (and its Dragon's Breath upgrade) fires 25% faster
+  and reloads 50% faster. The Gale Cannon, the Hunting Shotgun and the carry limit are as before.
+- Spreading fire: it is louder (a crackling roar from the fire nearest you), burning ceilings
+  show rolling balls of fire under dark smoke instead of flat sheets, wooden furniture and crates
+  catch and burn too, and burnt walls show charred grain and grey ash with embers glowing in the
+  cracks.
+
+Earlier in 2026-12-03's build:
+- Spreading fire: the flamethrower and fire grenades set wood and plain walls alight. The fire
+  climbs walls, rolls over ceilings and can fill a whole room, burning for about a minute; metal
+  and stone don't catch. Its flames hurt like the flamethrower's fires on the ground. Burnt walls
+  and ceilings stay charred, their embers cooling, for the rest of the match.
+- Admin panel: the Esc menu's Admin panel button now shows after AdminLogin, and heal, armour, ammo
+  or a weapon given to a player who is a Clot go to the body they come back in.
+- Host and solo menus: the end game boss (Patriarch, King Fleshpound or Abomination) is picked on
+  the Game Rules tab as "End game boss", next to Use EndGame Boss (View Advanced Options), in solo
+  and Endless games too. It used to sit alone on the host menu's Server Rules tab.
+- Hunting Shotgun ammo is about a third of the price it was: a shell costs 6.50 before the
+  difficulty's prices (it was 20, eight times a Shotgun shell).
+- The BFG fires only when aimed, like the LAW: aim, then fire; it holds the aim through its
+  charge and lowers it after the shot.
+
+Earlier in 2026-12-02's build:
+- Admin panel (J, or the Esc menu's Admin panel button; for logged-in admins and the host): heal,
+  armour, ammo, god mode, cash, a weapon, bring, go to, spectate, kick and ban a player; smite one
+  (blow up, launch, freeze, or a Clot until the wave ends); start or end a wave, set the next wave,
+  more trader time, the specimen limit, end the match; spawn specimens or pickups at your
+  crosshair; events (rush, nuke, holdout round, a random gun for all, cash rain, next wave all one
+  specimen, a wave twist, giant or tiny specimens); and the server rules of the match being played,
+  changed at once. Everything done is said in chat.
+- Control hints: short tips that name your own key when it would help, like reloading when the
+  magazine runs low, healing when you're hurt, or finding the trader between waves. Each one shows
+  once. Turn them off in Settings > Game > Show Hints; type ResetHints in the console to see them
+  all again.
+- Server rules page: in the host or solo menu's Game Rules tab (View Advanced Options ticked), the
+  Rule set row opens a page with preset cards, the rules by category with sliders and checklists of
+  guns and specimens, what differs from Classic, and what players will see.
+- The trader line (Find Trader) only shows a way a player can really walk: no jumps higher than
+  you can make, no drops that would hurt, and nothing through spots blocked to players.
+- Bots: a few stock bot bugs fixed. Bots finish jumps they used to break off, no longer react to
+  rocket warnings that are out of date, and no longer dodge the Patriarch's chaingun while it is
+  already hitting them.
+
+Earlier in 2026-12-01's build:
+- Server rules: server owners can set prices, the trader, the starting kit, banned guns, specimen
+  health, damage and speed, wave size, the boss, rewards, elite specimens with a coloured glow,
+  wave modifiers (Fast, Sirens, Low Gravity, Darkness, Clot Rush and more), presets and a preset
+  vote. In the host menu, the solo game menu, web admin or on the command line; see "Running a
+  server" above and ServerRules.txt. With nothing set the game plays as before.
+- Keys: new players start with every Killing Floor key bound: R reload, middle mouse fire mode,
+  Shift sprint, H perks, G grenade, B toss cash, Q quick heal, F flashlight, V quick melee
+  (Zombies), M find trader. If you played before, your keys stay as they were: bind the rest in
+  Settings > Input > Configure Controls, at the bottom under Killing Floor.
+- Sprint starts when you hold the key before you move, and tossed cash no longer lands straight
+  back in your own pocket.
+- The Find Trader key now shows on its own row in the controls menu (it showed under Find Red
+  Base).
+- Bots die less and win more on the harder difficulties, beat the Patriarch on Suicidal most of
+  the time, and spend their cash on the trader's upgrades of their guns. Specimens stuck for good
+  no longer hold up the wave.
+- Effects: fire burns orange instead of white and purple, blast smoke is grey and brown, shotgun
+  flashes and the cryo burst no longer white out the view, gore haze clears sooner, and small
+  blasts show their fire flash again.
+
+Earlier in 2026-11-28's build:
+- Zombies: the game no longer lags or freezes when a player dies. The Zombies-mode specimens have
+  no eating animation, and the ones that went to eat the body anyway held up the whole game until
+  it was gone. They now leave the body alone. Specimens in the other game types eat as before.
+- Online aim: with a high ping your shots go where your crosshair was when you fired. Before, above
+  about 100 ms the server fired them from its own, older copy of your aim and spot, so they could
+  land a degree or more off during recoil or while turning. Projectiles now head for the crosshair
+  instead of flying beside it, and the crosshair stays on your aim while the screen shakes.
+- Bug sweep fixes:
+  - Upgraded weapons get their perk's bonuses like the gun they came from (Phase Rifle, Event
+    Horizon, Twin Lasers, Sunspot, Cryo Cannon, Railgun, Gale Cannon, BFG and the rest). The Void
+    Executioner's blast counts for the Berserker.
+  - Grenades, rockets and other blasts never count as headshots.
+  - A bot giving cash to a player who leaves or dies no longer crashes the game.
+  - A Patriarch who can't find room to spawn no longer hands you the win after a minute.
+  - A raging Fleshpound no longer floats or flies at you after starting to climb something, and now
+    thaws and bleeds out without a head as it should.
+  - Far-off specimens move properly on dedicated servers when a player can see them, and no longer
+    bunch up inside each other.
+  - Picking up a 9mm keeps your Wasp's upgrade and ammo. Dropping Hellcats no longer copies the
+    upgrade. Twin Lasers and the Sunspot can be thrown and sold, and leave you a plain 9mm.
+  - The Bullpup's burst mode really fires faster and tighter.
+  - The Executioner's flying cut no longer hits or teleports through walls.
+  - Stinger bolts no longer stick in and blow up team-mates, and bolts can't be picked up before
+    they burst.
+  - Bots weld only doors they are next to, and no longer stand unarmed at sealed doors in Zombies.
+  - Toggle Aim and the cash throw amount work in every game mode right away; no UT2004 "Try a
+    Mod" window in the server browser; the All Killing Floor games search stops when you pick
+    another game type.
+  - Many smaller fixes for online play, the HUD and the menus.
+- Fixes from player feedback:
+  - Dual 9mms and dual machine pistols fire left and right in turn again (after aiming or a
+    weapon switch only the right one fired).
+  - Picking up a Handcannon while you have the Event Horizon no longer adds its ammo to the
+    Event Horizon. The same went for the other upgrades built on a gun (Bile Barrels, Gale
+    Cannon, Railgun and more).
+  - A dropped upgraded weapon stays upgraded when it is picked up again (the Dragon's Breath
+    came back a plain shotgun).
+  - One-hit kills (Endless and Zombies) now kill Fleshpounds and Scrakes with any weapon. Only
+    the bosses are spared.
+  - Fire from burning bodies no longer hurts players.
+  - A Siren's scream stops shaking the screen when she dies, and an old scream no longer
+    shakes it out of nowhere.
+  - Real first-person death looks out from the eyes instead of from inside the head.
+  - Zombies: holding use repairs barricades again even if you changed the Use key in the
+    controls menu, and dying in an online game no longer slows the game to a crawl.
+  - Starting a map straight from the command line no longer crashes at the lobby.
+  - The Cryo Cannon freezes Fleshpounds, the Endless Nuke kills them, and a stuck Fleshpound is
+    sent back into the wave instead of holding it up.
+  - A dropped upgraded pair of 9mms stays upgraded when someone else picks it up.
+- The HUD back to 2.52's layout without the stretching: the bullet after the rounds in the ammo
+  row, the numbers their old size, square cells in the weight bar, the map's tint over the HUD
+  again, and the clock's digits filling its window, centred.
+- Server browser: an old saved game type of * (every UT2004 server) is now All Killing Floor
+  games.
+- The scoreboard shows health as a number, coloured by how hurt the player is, and lists
+  spectators under the players.
+- Toggle Aim in Settings > Game: press alt fire to aim and again to lower the gun (off by
+  default: hold to aim).
+- Muzzle flash light 10% dimmer, and weapon sway settles back about twice as fast.
+- Server browser: a Favorites tab, and "All Killing Floor games" lists every KF game type at
+  once.
+- Team VS KF: server setting "Player specimens" picks what players can rise as, e.g.
+  "Fleshpound" or "Clot, Gorefast, Scrake".
+- Big waves run lighter: specimens far from every player and out of sight think, look about
+  and walk more cheaply, and the enemy search and noise checks skip work that changes nothing.
+  With 100 specimens their physics takes about a fifth less time and their pathing about a
+  third less. Server settings sit in KFMod254.ini under [KFMod.KFMonsterController] and
+  [KFMod.KFMonster]; bFarMove=False keeps far specimens on normal walking.
+
+Earlier in 2026-11-22's build:
+- Fifteen more trader upgrades: the Sunspot, Gale Cannon, Event Horizon, Bile Barrels, Phase
+  Rifle, Sludge Thrower, Twin Lasers, Hive Darts, Boomerang Blade, Gravity Maul and Singularity
+  Grenades, and some silly ones: the Bowling Launcher, Disco Grenades, Inflator and Fish.
+- The trader offers upgrades for guns it doesn't sell, like the 9mm.
+- Damage you can see on specimens: arms shot off, stumps that drip and leave trails, flinches
+  where they're hit, wall slams, lasers that seal and char cuts, plasma scorch, acid burns and
+  venom that swells the head. Burning specimens darken instead of flashing bright.
+- Better frame rate with the BFG: its blast and lens cost less and a crowd no longer dies in a
+  single frame. Bots also cost less to run.
+- Hit blur no longer wipes specimens off the screen, and heavy hits shake the camera less.
+- A rebuilt trader: your gear on the left, the item card with its UPGRADE button in the middle,
+  the shop on the right. Many weapons can be upgraded, and some turn into something new: the
+  LAW into the BFG or the Gore Cannon, the Bullpup into the Railgun, the Crossbow into the Cryo
+  Cannon and the Axe into the Void Executioner.
+- Quake and Half-Life style player movement.
+- Endless: power-ups, glory kills, and two new bosses, the King Fleshpound and the Abomination.
+- Team VS KF rebuilt.
+- A rebuilt flamethrower, bodies cut in two at the waist, and gunfire and blasts heard from afar.
+- Zombies game type.
+- Screen effects: bloom, hit blur and vivid colours, each with its own option.
+- A shadowed flashlight that lights the world and casts shadows (Direct3D only).
+- Night vision for the Commando: hold F. A tap of F, for every perk, takes out the 9mm and
+  switches its light.
+- Default keys for the mod's actions: E (hold to repair and revive in Zombies), Q quick heal,
+  V quick melee (Zombies), F flashlight and night vision. Keys you have already set are kept.
+- Reworked gore, blood and fire, melee swings and view shake.
+- 127 remastered weapon sounds.
+- Smarter specimens: they spread out and swarm, Gorefasts and Crawlers lead a moving target,
+  and they spawn further away from players.
+- Smarter bots: better at the trader, with dropped weapons and when cornered, and they now hold
+  positions, heal the team and use grenades.
+- Fixes for perks, the trader, the lobby, the HUD and the scoreboard, and many multiplayer fixes.
+- Better frame rate in heavy fights: bodies at rest, bullet holes and fires cost less.
+- The trader's first aid kit is priced by the health you are missing, as armour is priced by the
+  armour you are missing.

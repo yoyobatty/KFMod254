@@ -1,0 +1,485 @@
+[Public]
+Object=(Class=class,MetaClass=Xinterface.GUIUserKeyBinding,Name=KFGui.KFKeyBindings)
+
+[GUIBuyMenu]
+BoxForCategories.Hint="Choose among these categories of equipment."
+catbg.Caption="Categories"
+infbg.Caption="Info"
+itmbg.Caption="Items"
+itmbox.Hint="Equipment in this category"
+UpgradesHeader="Upgrades"
+AllHeader="All"
+ownbg.Caption="Inventory"
+
+[GUIBuyMenuFooter]
+AutoAmmo.Caption="AutoAmmo"
+AutoAmmo.Hint="Fill ammo for all weapons."
+Complete.Caption="Complete"
+Complete.Hint="Close the trader menu."
+Fill.Caption="Fill Up"
+Fill.Hint="Fill up on currently selected ammo."
+Purchase.Caption="Buy"
+Purchase.Hint="Buy currently selected weapon"
+
+[GUIBuyWeaponInfoPanel]
+PowerCap.Caption="Power:"
+RangeCap.Caption="Range:"
+SpeedCap.Caption="Speed:"
+
+[GUIClassMenu]
+GamePageHeader.Caption="Select Class"
+infbg.Caption="Class Info"
+itmbg.Caption="Player Classes"
+itmbox.Hint="Available Classes"
+
+[GUIClassMenuFooter]
+Complete.Caption="ENTER GAME"
+Complete.Hint="choose this class, and start the game."
+SpectateButton.Caption="SPECTATE"
+SpectateButton.Hint="Choose to Spectate the game."
+
+[GUILibraryMenu]
+BoxForCategories.Hint="Choose among these categories of equipment."
+TimerTextBox.Caption="SHOP CLOSES IN: "
+catbg.Caption="Categories"
+infbg.Caption="Info"
+itmbg.Caption="Items"
+itmbox.Hint="Equipment in this category"
+
+[GUILibraryMenuFooter]
+AutoAmmo.Caption="AutoAmmo"
+AutoAmmo.Hint="Fill ammo for all weapons."
+Cancel.Caption="Cancel"
+Cancel.Hint="Don't buy these weapons."
+Complete.Caption="Complete"
+Complete.Hint="Purchase weapons and save changes."
+Fill.Caption="Fill Up"
+Fill.Hint="Fill up on currently selected ammo."
+PlayerScore.Caption="Cash: 0"
+Purchase.Caption="Buy"
+Purchase.Hint="Buy currently selected weapon"
+playerweight.Caption="Weight: 0.0"
+
+[GUIVeterancyBinder]
+ContMatchButton.Caption="ACCEPT"
+
+[KFAddBotButton]
+ButtonCaption="Add Bot"
+
+[KFAudioSettingsTab]
+AudioBK1.Caption="Sound Effects"
+AudioBK3.Caption="Text To Speech"
+AudioDefaultDriver.Caption="System Driver"
+AudioDefaultDriver.Hint="Use system installed OpenAL driver"
+AudioEffectsVolumeSlider.Caption="Effects Volume"
+AudioEffectsVolumeSlider.Hint="Adjusts the volume of all in game sound effects."
+AudioEnableTTS.Caption="Enable In Game"
+AudioEnableTTS.Hint="Enables Text-To-Speech message processing"
+AudioLowDetail.Caption="Low Sound Detail"
+AudioLowDetail.Hint="Lowers quality of sound."
+AudioMessageBeep.Caption="Message Beep"
+AudioMessageBeep.Hint="Enables a beep when receiving a text message from other players."
+AudioMode.Caption="Audio Mode"
+AudioMode.Hint="Changes the audio system mode."
+AudioMusicVolume.Caption="Music Volume"
+AudioMusicVolume.Hint="Adjusts the volume of the background music."
+AudioReverseStereo.Caption="Reverse Stereo"
+AudioReverseStereo.Hint="Reverses the left and right audio channels."
+EnableVoiceChat.Caption="Voice Chat"
+EnableVoiceChat.Hint="Enables the voice chat system during online matches."
+IRCTextToSpeech.Caption="Enable on IRC"
+IRCTextToSpeech.Hint="Enables Text-To-Speech processing in the IRC client (only messages from active tab is processed)"
+OnlyTeamTTSCheck.Caption="Team Messages Only"
+OnlyTeamTTSCheck.Hint="If enabled, only team messages will be spoken in team games, unless the match or round is over."
+VoiceOptions.ButtonCaption="Configure"
+VoiceOptions.MenuTitle="Voice Chat Options"
+VoiceOptions.Caption="Voice Options"
+
+[KFBrowser_RulesList]
+LateJoinersString="No Late Joiners"
+
+[KFConfirmSPpage]
+NoButton.Caption="NO"
+QuitDesc.Caption="Are you sure you wish to start a new Single Player game?"
+YesButton.Caption="YES"
+
+[KFControlBinder]
+BindingLabel[0]="Movement"
+BindingLabel[1]="Forward"
+BindingLabel[2]="Backward"
+BindingLabel[3]="Strafe Left"
+BindingLabel[4]="Strafe Right"
+BindingLabel[5]="Jump"
+BindingLabel[6]="Walk"
+BindingLabel[7]="Crouch"
+BindingLabel[8]="Strafe Toggle"
+BindingLabel[9]="Looking"
+BindingLabel[10]="Turn Left"
+BindingLabel[11]="Turn Right"
+BindingLabel[12]="Look Up"
+BindingLabel[13]="Look Down"
+BindingLabel[14]="Center View"
+BindingLabel[15]="Toggle 'BehindView'"
+BindingLabel[16]="Toggle Camera Mode"
+BindingLabel[17]="Weapons"
+BindingLabel[18]="Fire"
+BindingLabel[19]="Alt-Fire"
+BindingLabel[20]="Reload"
+BindingLabel[21]="Throw Weapon"
+BindingLabel[22]="Best Weapon"
+BindingLabel[23]="Switch to Knife"
+BindingLabel[24]="Next Weapon"
+BindingLabel[25]="Prev Weapon"
+BindingLabel[26]="Last Weapon"
+BindingLabel[27]="Throw Grenade"
+BindingLabel[28]="Communication"
+BindingLabel[29]="Say"
+BindingLabel[30]="Team Say"
+BindingLabel[31]="In Game Chat"
+BindingLabel[32]="Perks Menu"
+BindingLabel[33]="Activate Microphone"
+BindingLabel[34]="Speak in Public Channel"
+BindingLabel[35]="Speak in local Channel"
+BindingLabel[36]="Speak in Team Channel"
+BindingLabel[37]="Toggle Public Channel"
+BindingLabel[38]="Toggle Local Channel"
+BindingLabel[39]="Toggle Team Channel"
+BindingLabel[40]="ShoutSupport"
+BindingLabel[41]="ShoutFormUp"
+BindingLabel[42]="ShoutTakeThis"
+BindingLabel[43]="ShoutTrading"
+BindingLabel[44]="ShoutMedic"
+BindingLabel[45]="ShoutWelding"
+BindingLabel[46]="ShoutCovering"
+BindingLabel[47]="Taunts"
+BindingLabel[48]="Pelvic Thrust"
+BindingLabel[49]="Ass Smack"
+BindingLabel[50]="Throat Cut"
+BindingLabel[51]="Brag"
+BindingLabel[52]="Hud"
+BindingLabel[53]="Grow Hud"
+BindingLabel[54]="Shrink Hud"
+BindingLabel[55]="Game"
+BindingLabel[56]="Use"
+BindingLabel[57]="Pause"
+BindingLabel[58]="Screenshot"
+BindingLabel[59]="Drop Cash"
+BindingLabel[60]="Show Personal Stats"
+BindingLabel[61]="View Next Player's Stats"
+BindingLabel[62]="Server Info"
+BindingLabel[63]="Miscellaneous"
+BindingLabel[64]="Show Objectives"
+BindingLabel[65]="Menu"
+BindingLabel[66]="Music Player"
+BindingLabel[67]="Voting Menu"
+BindingLabel[68]="Toggle Console"
+BindingLabel[69]="View Connection Status"
+BindingLabel[70]="Cancel Pending Connection"
+BindingLabel[71]="Select Melee"
+BindingLabel[72]="Select Pistol/Bullpup"
+BindingLabel[73]="Select Handcannon/Shotgun"
+BindingLabel[74]="Select LAW/Crossbow/Winchester"
+BindingLabel[75]="Select Syringe/Welder"
+BindingLabel[76]="Toggle Player Light"
+Headings[0]="Action"
+PageCaption="Configure Keys"
+
+[KFDCOptionPage]
+MainMenuButton.Caption="MAIN MENU"
+QuitButton.Caption="EXIT UT2004"
+ReconnectButton.Caption="RECONNECT"
+ServerBrowserButton.Caption="SERVER BROWSER"
+cNetStatLabel.Caption="Select an option"
+
+[KFDecrepitFont]
+FontArrayNames=("KFFonts.Decrepit","KFFonts.Decrepit","KFFonts.Decrepit","KFFonts.Decrepit","KFFonts.Decrepit")
+
+[KFDisconnectPage]
+MainMenuButton.Caption="MAIN MENU"
+QuitButton.Caption="QUIT"
+ReconnectButton.Caption="RETRY"
+SettingsButton.Caption="SETTINGS"
+cNetStatLabel.Caption="Select an option"
+
+[KFGamePageMP]
+PageCaption="Killing Floor"
+SPFooter.PrimaryCaption="Listen"
+SPFooter.PrimaryHint="Start a listen server..."
+SPFooter.SecondaryCaption="Dedicated"
+SPFooter.SecondaryHint="Start a dedicated server..."
+
+[KFGamePageSP]
+PageCaption="Killing Floor"
+SPFooter.PrimaryCaption="Play"
+SPFooter.PrimaryHint="Face the hoards..."
+SPFooter.SecondaryCaption="Spectate"
+SPFooter.SecondaryHint="Spectate a match with these settings"
+
+[KFInstantActionPage]
+PageCaption="Single Player"
+
+[KFInvSquadConfig]
+WaveNumber.Caption="Squad No."
+WaveNumber.Hint="Select the squad you'd like to configure"
+
+[KFInvWaveConfig]
+DiffHint="How hard should this wave be."
+MaxInvaderHint="What is the maximum number of monsters to spawn for this wave."
+WaveNumber.Caption="Wave No."
+WaveNumber.Hint="Select the wave you'd like to configure"
+
+[KFInvasionLoginMenu]
+Panels=((Caption="Game",Hint="Game Controls"),(Caption="Server Info",Hint="Current map rotation and game settings"),(Caption="Communication",Hint="Manage communication with other players"),(Caption="Help",Hint="How to survive in Killing Floor"),(Caption="Help",Hint="Helpful hints"))
+
+[KFLobbyChat]
+ebSend.Caption="Say: "
+ebSend.Hint="Prefix a message with a dot (.) to send a team message or a slash (/) to send a command."
+
+[KFLoginControls]
+LeaveMPButtonText="Disconnect"
+LeaveSPButtonText="Forfeit"
+SpectateButtonText="Spectate"
+JoinGameButtonText="Join"
+ContextItems=("Unignore text","Unignore speech","Unignore voice chat","Unban from voice chat")
+DefaultItems=("Ignore text","Ignore speech","Ignore voice chat","Ban from voice chat")
+KickPlayer="Kick "
+BanPlayer="Ban "
+BuddyText="Add To Buddy List"
+RedTeam="Fireteam:"
+BrowserButton.Caption="Server Browser"
+FavoritesButton.Caption="Add to Favs"
+FavoritesButton.Hint="Add this server to your Favorites"
+KickVotingButton.Caption="Kick Voting"
+MapVotingButton.Caption="Map Voting"
+MatchSetupButton.Caption="Match Setup"
+PerksMenuButton.Caption="Perks"
+QuitGameButton.Caption="Exit Game"
+SBFFA.Caption="Players"
+SBRed.Caption="Fireteam"
+SettingsButton.Caption="Settings"
+SpectateButton.Caption="Spectate"
+AdminPanelButton.Caption="Admin panel"
+
+[KFMOTD]
+QuickPlay.Caption="QUICK PLAY"
+QuickPlay.Hint="Open a dialog that can help you easily find the best online server based on your criteria"
+
+[KFMainMenu]
+HostButton.Caption="Create Game"
+HostButton.Hint="Start a server and invite others to join your game"
+KFVersionNumLabel.Caption="v2.54"
+ModsAndDemosButton.Caption="Credits "
+ModsAndDemosButton.Hint="The Talent behind KF"
+MultiplayerButton.Caption="Servers"
+MultiplayerButton.Hint="All hell breaks loose..."
+QuitButton.Caption="Exit "
+QuitButton.Hint="Leave the game"
+SettingsButton.Caption="Settings"
+SettingsButton.Hint="Change your controls and settings"
+CampaignButton.Caption="Campaign"
+CampaignButton.Hint="KFMod 1.0's single-player story"
+SoloPlayButton.Caption="Solo Play"
+SoloPlayButton.Hint="Play solo offline"
+
+[KFMapPage]
+FilterCheck.Caption="Only Official KF Maps"
+FilterCheck.Hint="Hides all those that are not official Killing Floor maps"
+
+[KFMutatorPage]
+AllowUT2k4Muts.Caption="Allow UT2004 mutators"
+AllowUT2k4Muts.Hint="Allows mutators from UT2004, be careful."
+
+[KFNetworkStatusMsg]
+StatusMessages[3]="Sorry, This Killing Floor server does not accept late joiners."
+StatusMessages[9]="This copy of Killing Floor is not compatible with the server you are connecting to."
+StatusTitle[3]="No Late Joiners"
+
+[KFPlayerSettings]
+CashThrowBox.Caption="Cash Throw Amount"
+CashThrowBox.Hint="This is the amount of cash you throw each time you press the Drop Cash key"
+PlayerSmallWeap.Caption="Real Death FX"
+PlayerSmallWeap.Hint="Makes your camera show from ur eyes when you DIE."
+
+[KFQuitPage]
+NoButton.Caption="NO"
+QuitDesc.Caption="You can run. But they'll find you before dawn."
+YesButton.Caption="YES"
+
+[KFRemoveAllBotButton]
+ButtonCaption="Clear Bots"
+
+[KFRemoveBotButton]
+ButtonCaption="Remove Bot"
+
+[KFServerBrowser]
+PanelCaption=("Internet Games","LAN","Favorites","Chat","Buddies","Internet")
+PanelHint=("Choose from hundreds of Killing FLoor servers across the world","View all Killing Floor servers currently running on your LAN","Choose a server to join from among your favorites","KF integrated IRC client","See where your buddies are currently playing, or join them in the game","The latest on KF")
+GameTypeCombo.Caption="Game Type"
+GameTypeCombo.Hint="Choose the gametype to query"
+ServerBrowserHeader.Caption="Server Browser"
+AllKFGamesText="All Killing Floor games"
+
+[KFSettingsPage]
+PanelCaption=("Display","Audio","Player","Game","Input","HUD",)
+PanelHint=("Select your resolution or change your display and detail settings...","Adjust your audio experience...","Configure your Killing Floor Avatar...","Configure game and network related settings...","Configure misc. input options...","Customize your HUD...",)
+SettingHeader.Caption="Settings"
+
+[KFSpeechBinder]
+Headings[0]="Phrase"
+PageCaption="Speech Binder"
+
+[KFTab_DetailSettings]
+BloomDetail.Caption="Bloom"
+BloomDetail.Hint="Bright lights, fire and muzzle flashes glow past their edges. Direct3D only."
+BrightnessSlider.Caption="Brightness"
+BrightnessSlider.Hint="Use the slider to adjust the Brightness to suit your monitor."
+ContrastSlider.Caption="Contrast"
+ContrastSlider.Hint="Use the slider to adjust the Contrast to suit your monitor."
+DetailCharacterDetail.Caption="Character Detail"
+DetailCharacterDetail.Hint="Changes how much character detail will be rendered."
+DetailCharacterShadows.Caption="Character Shadows"
+DetailCharacterShadows.Hint="Adjust the detail of character shadows.  'Blob' or 'None' recommended for low-performance PC's"
+DetailCoronas.Caption="Coronas"
+DetailCoronas.Hint="Enables coronas."
+DetailDecalStay.Caption="Decal Stay"
+DetailDecalStay.Hint="Changes how long weapon scarring effects stay around."
+DetailDecals.Caption="Decals"
+DetailDecals.Hint="Enables weapon scarring effects."
+DetailDecoLayers.Caption="Foliage"
+DetailDecoLayers.Hint="Enables grass and other decorative foliage."
+DetailDetailTextures.Caption="Detail Textures"
+DetailDetailTextures.Hint="Enables detail textures."
+DetailDynamicLighting.Caption="Dynamic Lighting"
+DetailDynamicLighting.Hint="Enables dynamic lights."
+DetailPhysics.Caption="Physics Detail"
+DetailPhysics.Hint="Changes the physics simulation level of detail."
+DetailProjectors.Caption="Projectors"
+DetailProjectors.Hint="Enables projectors."
+DetailTextureDetail.Caption="Texture Detail"
+DetailTextureDetail.Hint="Changes how much world detail will be rendered."
+DetailTrilinear.Caption="Trilinear Filtering"
+DetailTrilinear.Hint="Enables trilinear filtering, recommended for high-performance PCs."
+DetailWorldDetail.Caption="World Detail"
+DetailWorldDetail.Hint="Changes the level of detail used for optional geometry and effects."
+DistanceLODSlider.Caption="Fog Distance"
+DistanceLODSlider.Hint="Reduce the fog distance to improve performance."
+GammaSlider.Caption="Gamma"
+GammaSlider.Hint="Use the slider to adjust the Gamma to suit your monitor."
+HitBlurDetail.Caption="Hit Blur"
+HitBlurDetail.Hint="Your view goes out of focus for a moment when you are hurt. Direct3D only."
+MeshLOD.Caption="Dynamic Mesh LOD"
+MeshLOD.Hint="Adjusts how aggressively character and vehicle details are reduced at a distance.  Higher settings increase the distance at which details are reduced, possibly improving visual detail at a cost in performance"
+RenderDeviceCombo.Caption="Render Device"
+RenderDeviceCombo.Hint="Alternate rendering devices may offer better performance on your machine."
+VideoColorDepth.Caption="Color Depth"
+VideoColorDepth.Hint="Select the maximum number of colors to display at one time."
+VideoFullScreen.Caption="Full Screen"
+VideoFullScreen.Hint="Check this box to run the game full screen."
+VideoResolution.Caption="Resolution"
+VideoResolution.Hint="Select the video resolution at which you wish to play."
+WeatherEffects.Caption="Weather Effects"
+WeatherEffects.Hint="Enable weather effects like rain-drops and lightning."
+sbSection1.Caption="Resolution"
+sbSection2.Caption="Options"
+sbSection3.Caption="Gamma Test"
+MuzzleLightDetail.Caption="Muzzle Flash Light"
+MuzzleLightDetail.Hint="Your own shots light up what is ahead of you for an instant, with shadows behind whatever stands in the flash. Direct3D 9 and 8 only."
+TorchDetail.Caption="Shadowed Flashlight"
+TorchDetail.Hint="Your own flashlight lights everything it reaches, with shadows behind whatever stands in the beam. Direct3D 9 and 8 only. Costs some frame rate while it is on."
+VividDetail.Caption="Vivid Colours"
+VividDetail.Hint="Strong colours stand out more: fire, blood and lights are richer against the dark. Direct3D only."
+
+[KFTab_MidGameHelp]
+NextHint.Caption="Next Hint"
+PrevHint.Caption="Previous Hint"
+sbGameDesc.Caption="Game Description"
+sbHints.Caption="Helpful Hints"
+
+[KFWaveConfigMenu]
+DiffHint="How hard should this wave be."
+DurationHint="How long should this wave last."
+MaxInvaderHint="What is the maximum number of monsters to spawn for this wave."
+AIHint="Allow/Disallow this monster"
+WaveNumber.Caption="Wave No."
+WaveNumber.Hint="Select the wave you'd like to configure"
+
+[KFWiki]
+HiddenText="Hidden"
+LoadingText="...Loading D.R.F Database..."
+PanelCaption="Weapons"
+WeaponBK.Caption="Weapon"
+WeaponPrefWeapList.Hint="Select order for weapons"
+WeaponPriorityBK.Caption="Information"
+
+[LobbyFooter]
+Cancel.Caption="Disconnect"
+Cancel.Hint="Disconnect From This Server"
+Options.Caption="Options"
+Options.Hint="Change game settings."
+ReadyButton.Caption="Ready"
+ReadyButton.Hint="Click to indicate you are ready to play"
+
+[LobbyMenu]
+BotComboBox1.Caption="                                   Bot Control"
+BotComboBox1.Hint="Select Bot to Add"
+ReadyBox0.Caption="NAME1"
+ReadyBox1.Caption="NAME2"
+ReadyBox2.Caption="NAME3"
+ReadyBox3.Caption="NAME4"
+ReadyBox4.Caption="NAME5"
+ReadyBox5.Caption="NAME6"
+TimeOutCounter.Caption="Game will auto-commence in: "
+
+[GUITraderRefill]
+Hint="Fill every weapon's ammo (with too little cash, a share for each), and mend your armour if you have the cash for both."
+
+[KFCampaignPage]
+ContinueFrom="Last checkpoint:"
+NoSave="No checkpoint saved yet."
+BackButton.Caption="BACK"
+ContinueButton.Caption="CONTINUE"
+NewButton.Caption="NEW CAMPAIGN"
+QuitDesc.Caption="Killing Floor 1.0: the campaign"
+TrainingButton.Caption="TRAINING"
+
+[KFGameSettings]
+GoreText[0]="No Gore"
+GoreText[1]="Reduced Gore"
+GoreText[2]="Normal Gore"
+GoreText[3]="Extreme Gore"
+GoreHint="Extreme: every giblet and drop of blood. Normal: fewer giblets and a little less blood, for smoother big fights. Reduced: nothing cut off or blown apart. No Gore: no blood."
+GameToggleAim.Caption="Toggle Aim"
+GameToggleAim.Hint="On: a press of alt fire aims down the sights and the next press lowers the gun. Off: you aim while alt fire is held."
+GameShowHints.Caption="Show Hints"
+GameShowHints.Hint="Short tips that name your key for a Killing Floor command when it would help, each shown once. Type ResetHints in the console to see them all again."
+GameZombiesSprint.Caption="Zombies Sprint"
+GameZombiesSprint.Hint="On: in every mode you lower and tilt your gun while sprinting, and it bobs harder, as in Zombies mode. Zombies mode always has it."
+GameDamageNumbers.Caption="Show damage dealt"
+GameDamageNumbers.Hint="The damage of each of your hits floats up from what you hit."
+
+[KFRulesPage]
+EditedText=" (edited): "
+ChangesText=" changes from Classic"
+OneChangeText="1 change from Classic"
+NoChangesText="Plays as the game was made"
+SummaryTitle="Players will see:"
+ChosenMark=" * "
+SetsText="Sets "
+WindowName="Server rules"
+ResetAllButton.Caption="Reset all"
+ResetOneButton.Caption="Reset this"
+LiveTitle="Server rules: this match, live"
+NextWaveText=" (next wave)"
+
+[KFAdminPanel]
+TabNames[0]="Players"
+TabNames[1]="Game"
+TabNames[2]="Spawn"
+TabNames[3]="Events"
+EveryoneText="Everyone"
+PickText="Pick a player in the list (or Everyone) first."
+HintText="The buttons act on the player picked in the list; Everyone means every living player."
+RulesText="Rules (live)"
+WaitText="Asking the server for its rules..."
+WaitReplyText="Asked the server..."
+WindowName="Admin panel"

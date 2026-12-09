@@ -1,0 +1,4 @@
+[Public]
+Player=(DefaultName="Stalker",Race="DRF",Mesh=KFSoldiers.StalkerPlayer,species=KFmod.SoldierSpecies,BodySkin=KFCharacters.Zombie4Shader,FaceSkin=KFCharacters.SirenHairFB,Portrait=KFPortraits.StalkerPortrait,Text="Meet Claire. A DRF squad captured her, and trained her in table etiquette, the use of toilets, and finally, how to hold a firearm. All in the hopes that she put her rotting self to good use, and help tag some of her former 'colleagues'. So far, it's been a resounding success. She plans to join a book club when this is all over. And try on clothes.'",Sex=Female,Accuracy=+2.0,Aggressiveness=+1.0,StrafingAbility=+2.0,CombatStyle=-1,Tactics=+2.5,FavoriteWeapon=XWeapons.RocketLauncher,Ragdoll="",Skeleton=KFSoldiers.Soldier,Menu="SP",BotUse=1)
+
+
