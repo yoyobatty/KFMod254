@@ -10,37 +10,41 @@ collect update rars anymore.
   DVD editions all have it).
 - Patch 3369, or the OldUnreal community patch.
 
-## Installing
+## Install or update: one file
 
-Pick one:
+1. Download **[Update.KFMod254.bat](https://github.com/yoyobatty/KFMod254/releases/latest/download/Update.KFMod254.bat)**.
+2. Double-click it.
 
-- **Download everything at once:** on this page, Code > Download ZIP (about 700 MB unpacked). Extract the
-  `KFMod254` folder into your UT2004 folder, so it sits next to UT2004's own `System` folder, for example
-  `C:\UT2004\KFMod254\`.
-- **Let the updater fetch it:** make an empty `KFMod254` folder in your UT2004 folder, put
-  [`Update KFMod254.bat`](KFMod254/Update%20KFMod254.bat) and [`kfupdate.ps1`](KFMod254/kfupdate.ps1) from this repo
-  in it, and run `Update KFMod254.bat`. It downloads the whole mod.
+That's it. It finds your UT2004 folder by itself (Steam, CD/DVD, or the usual folders) and asks only if it finds more
+than one. With no KFMod254 yet it downloads the whole mod (about 700 MB). With an older KFMod254, from the rars or
+anywhere else, it downloads only the files that changed. Then play with `Play KF.bat` in the `KFMod254` folder.
 
-Then run `Play KF.bat` in the `KFMod254` folder. `Readme.txt` there has the game types, settings and server setup.
+After the first run the updater lives in your `KFMod254` folder: double-click `Update KFMod254.bat` there whenever a new
+build comes out. Close the game and the editor first: they lock their files.
 
-## Updating
+Windows may say "Windows protected your PC" the first time, because the file comes from the internet. Click
+**More info**, then **Run anyway**. The updater is plain text: open it in Notepad to see what it does.
 
-Run `Update KFMod254.bat` in your `KFMod254` folder. It checks your files against the newest build here, downloads the
-ones that differ and checks each download before putting it in place. Close the game and the editor first: they lock
-their files.
+Good to know:
 
 - `Update KFMod254.bat -Check` only lists what would change.
 - If you edited a `.bat` or `.ini` file that came with the mod (`KFServer.bat`, say), the updater keeps yours and saves
-  the new one next to it as `KFServer.bat.new`.
-- Your settings (`System\KFMod254.ini`, `System\KFMod254User.ini`), your own maps and your logs are never touched.
+  the new one next to it as `KFServer.bat.new`. The first time it runs in an install from the rars it can't tell your
+  edits from an older build's file: it puts the new one in place and keeps yours as `KFServer.bat.old`.
+- Your settings (`System\KFMod254.ini`, `System\KFMod254User.ini`) stay yours. When a build needs something new in
+  them (a new package, a new setting, a new default key bind), the updater adds just that and tells you what it
+  changed. Anything you changed yourself stays as you set it, and the file as it was before is kept as `.ini.old`.
+- Your own maps and your logs are never touched.
+
+Prefer it by hand? Code > Download ZIP on this page, and extract the `KFMod254` folder into your UT2004 folder, next
+to UT2004's own `System` folder (for example `C:\UT2004\KFMod254\`).
 
 ## Linux
 
-Same idea with [`update.sh`](KFMod254/update.sh) (needs `curl`, which most systems have):
-
-- New install: make an empty `KFMod254` folder in your UT2004 folder, put `update.sh` from this repo in it and run
-  `bash update.sh`. It downloads the whole mod.
-- Update: run `bash update.sh` in your `KFMod254` folder. `bash update.sh --check` only lists what would change.
+Same idea with [`update.sh`](KFMod254/update.sh) (needs `curl`, which most systems have). Put it in your UT2004 folder
+(a new install: KFMod254 gets made there) or in your `KFMod254` folder, and run `bash update.sh`.
+`bash update.sh --check` only lists what would change. After the first run, update with `bash update.sh` in your
+`KFMod254` folder.
 
 To play, start the game from your UT2004 `System` folder with `-mod=KFMod254`. Folder names are case-sensitive on
 Linux, so keep it `KFMod254`.
