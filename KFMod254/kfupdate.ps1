@@ -333,7 +333,12 @@ try {
     exit 1
 }
 if ($tree.truncated) { Write-Host 'GitHub sent only part of the file list; try again later.' -ForegroundColor Red; exit 1 }
+# the build's name: the top line of its file list ("# Build of <date>"); a commit that only changed the updaters keeps it
 $title = ($commit.commit.message -split "`n")[0]
+try {
+    $list = (New-Object Net.WebClient).DownloadString("$Raw/$Repo/$($commit.sha)/$($Prefix)kfupdate.list")
+    if ($list -match '^# (.+?)\r?\n') { $title = $Matches[1] }
+} catch { }
 Write-Host "Newest build: $title"
 
 $state = Read-State
