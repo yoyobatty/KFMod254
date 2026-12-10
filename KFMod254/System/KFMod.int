@@ -81,7 +81,7 @@ ItemName="Bowling Launcher"
 PickupMessage="You got the Bowling Launcher!"
 
 [Bullpup]
-Description="A military grade automatic rifle. Can be fired in semi-auto or full auto firemodes and comes equipped with a scope for increased accuracy."
+Description="A military grade automatic rifle. Can be fired in 3 round bursts or full auto and comes equipped with a scope for increased accuracy."
 ItemName="Bullpup"
 
 [BullpupAmmo]

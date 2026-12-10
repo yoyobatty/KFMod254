@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-09
+Build of 2026-12-10
 
 
 WHAT YOU NEED
@@ -9,12 +9,16 @@ WHAT YOU NEED
 - Patch 3369, or the OldUnreal community patch.
 
 
-INSTALLING
+INSTALLING AND UPDATING
 
-Extract the archive into your UT2004 folder, so that the KFMod254 folder sits next to UT2004's
-own System folder. For example:
+Download Update.KFMod254.bat from https://github.com/yoyobatty/KFMod254/releases/latest and
+double-click it. It finds your UT2004 folder by itself, makes the KFMod254 folder next to
+UT2004's own System folder and downloads the mod into it. For example:
 
     C:\UT2004\KFMod254\
+
+To update, double-click Update KFMod254.bat in the KFMod254 folder. It downloads only the
+files that changed. On Linux, run "bash update.sh" in the KFMod254 folder.
 
 Do not move anything out of the KFMod254 folder.
 
@@ -74,6 +78,22 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- KFMod254 installs and updates from GitHub now, no more archives. Get Update.KFMod254.bat from
+  github.com/yoyobatty/KFMod254/releases and double-click it. It finds your UT2004 folder and
+  downloads only what changed.
+- Updates are a lot smaller now. KFMod's textures, sounds and models moved out of KFMod.u into
+  their own file, KFModAssets.u (37 MB), which you download once with this update. After that a
+  script fix only changes KFMod.u, which is 6 MB now instead of 41 MB.
+- Props and grenades in a lift ride up and down with it now, in single player and online. Thin
+  props used to fall through the lift's floor, and grenades bounced around, floated or got left
+  behind.
+- Using a mine picked up every mine on the map, and a bot walking over one did too. Now you only
+  pick up the one you use. A mine also can't go off a second time when the one next to it blows.
+- Trader: the Bullpup's description says 3 round bursts or full auto now (it said semi-auto).
+- Fewer script errors in the log, like the ones from throwing a grenade while dead, spectating or
+  playing a specimen in Versus.
+
+Earlier in 2026-12-09's build:
 - Admin panel: Revive brings a dead player back during a wave, at a player start or next to the
   team, with the starting gear or with the gear they died with (their dropped guns go away).
 - Smaller magazines: Bullpup 30, Machine-Pistol 15 (a pair 30), and the Deagle and Shotgun hold 7 plus one
