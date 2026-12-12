@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-10
+Build of 2026-12-11
 
 
 WHAT YOU NEED
@@ -78,6 +78,36 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Syringe heals work online now. On a server the syringe could play its heal and not heal anybody.
+  Now the needle lands when you aim at a teammate, even one who's moving, and you get KF1's
+  messages: "You healed X" and "You were healed by X".
+- Fixed a server crash on maps whose lifts have no physics setup, like KF-HelloNeighbor.
+- Kill messages for the LAW, grenades, stun grenades, the Deagle's exploding rounds and shrapnel
+  had the killer and the victim swapped (the Patriarch's rockets too).
+- Fire on the ceiling doesn't burn for waves anymore. A fire fed by bodies in a doorway could keep
+  the flames rolling along the ceiling for over a minute and a half. Now they stop after about
+  12 seconds.
+- LAW online: after a reload the rocket could look loaded and still not fire. The reload doesn't
+  get cut off now, and the HUD shows 0 until the rocket is in.
+- Second community gun pack: new 9mm, Dualies and Handcannon models, the Machine-Pistol gets a
+  model of its own (in your hands, on players and on the ground), and new third person Shotgun
+  and Winchester models.
+- Alex Quick's chat portrait isn't squished anymore, and the ammo count has room for 3 digits
+  (it used to read 1|18).
+- Admin panel: giving a gun or armour to a Versus specimen player doesn't work anymore (they got
+  a Shotgun and armour). Survivors still get them.
+- Versus: while dead, specimen players pick what they rise as with the number keys or the mouse
+  wheel, out of the specimens that wave sends. A player's specimen takes one of the wave's own
+  spawns, so killing it counts toward the wave. Once the wave's last specimen is out, dead
+  specimen players rise again next wave.
+- Versus: the 45 second heavy clock is gone. Once the wave's last specimen is out, a specimen
+  player who goes 30 seconds without hurting a survivor hands their specimen to the AI, so hiding
+  can't hold up a wave. Player specimens' specials have no cooldown (same as the AI's), they
+  can't be stunned or knocked down, and they jump 1.5 times as high (not the Crawler or Shade).
+  These are server settings now (StallTime, SpecialRestScale, bSpecimenStuns, SpecimenJump), and
+  admins can change them mid-match in the admin panel's rules page.
+
+Earlier in 2026-12-10's build:
 - KFMod254 installs and updates from GitHub now, no more archives. Get Update.KFMod254.bat from
   github.com/yoyobatty/KFMod254/releases and double-click it. It finds your UT2004 folder and
   downloads only what changed.

@@ -3,7 +3,7 @@
 In the host and solo menus, the Game Rules tab (with View Advanced Options ticked) has one "Server rules" row below
 the game's own settings; its button says the rule set in a few words and opens the rules page: preset cards, the
 categories (Economy, Trader, Loadout, Specimens, Waves, Boss, Players, Rewards, Elites, Fun, Feedback, Cash sharing,
-Variety), each setting with its own control (sliders in percent, checklists of guns and specimens), what differs from
+Variety, Versus), each setting with its own control (sliders in percent, checklists of guns and specimens), what differs from
 Classic marked, and what players will read. The preset vote is on the host menu's Server Rules tab. Web admin lists
 every setting. They work in all four modes (Survival, Endless, Zombies, Versus).
 They are saved in `KFServerRules.ini` in the game's own System folder (`...\Unreal Tournament 2004\System`, next to
@@ -53,10 +53,103 @@ last for that match only and are not saved to the ini.
 | Variance | WaveModChance [0], WaveMods [""] | wave modifiers: Fast, Sirens, LowGravity, NoTrader, Headshots, Darkness, BigHeads, ClotRush, FleshpoundParade, NoHealing |
 | | Preset ["Classic"] | built in: Classic, Hardcore, Arcade, MeleeOnly, PistolsOnly, BigSpender |
 | | bPresetVote [False] | at a match's end players vote the next preset: `VotePreset Name` |
+| Versus | SpecimenSpawnDelay [8] | seconds a specimen player waits to rise again after dying |
+| | PlayerSpecimens [""] | what specimen players may rise as: `Clot,Crawler,Stalker,Gorefast,Bloat,Siren,Shade,Wretch,Fleshpound,Scrake`. Empty: they pick from what each wave sends (number keys or next/previous weapon while dead), and one of them gets the wave's Fleshpound or Scrake from wave 2 |
+| | bBotSpecimens [True] | AI specimens fill the specimen side up to the survivors' size |
+| | SpecimenHealth [2] | a specimen player's health, times a wave specimen's (the Fleshpound and Scrake keep theirs) |
+| | BotAimSkill [5] | how well the survivor bots aim at specimen players (0-9; 0 = the bots' own aim, which never misses) |
+| | bVersusBoss [False] | a boss wave after each half's last wave |
+| | StallTime [30] | once the wave's last specimen is out, seconds a specimen player can go without hurting anyone before the AI takes over their specimen (0 = never) |
+| | SpecialRestScale [0] | cooldowns of the specials (pounce, sprint, rage, scream...), as a share of each one's own: 0 none, 1 the old cooldowns |
+| | bSpecimenStuns [False] | big hits, melee and stun grenades knock down and stun specimen players |
+| | SpecimenJump [1.5] | a specimen player's jump, times its own (not the Crawler's or the Shade's) |
 
 Game settings a preset may also set: StartingCash, MinRespawnCash, FinalWave, GameDifficulty, MaxZombiesOnce (32
 stays the default), EndGameBossClass, bUseEndGameBoss, FriendlyFireScale, InitialCountDownValue, bPerksEnabled,
 SwarmStrength, WaveStartSpawnPeriod.
+
+## Names for the lists
+
+The lists (BannedWeapons, AllowedWeapons, DisabledVariants) take the game's own class names, not what the trader
+shows. Case doesn't matter. StartingWeapons and PerkWeapons want the full name with `KFMod.` in front.
+
+Guns:
+
+| In the list | In game |
+|---|---|
+| Knife | Knife |
+| Axe | Axe |
+| Bat | Broken Pipe |
+| Chainsaw | Chainsaw |
+| Single | 9mm Tactical |
+| Dualies | Dual 9mms |
+| MachinePistol | Machine-Pistol |
+| DualMachinePistols | Dual Machine Pistols |
+| Deagle | Handcannon |
+| Revolver | Magnum Revolver |
+| Shotgun | Shotgun |
+| BoomStick | Hunting Shotgun |
+| BoomStickSuper | Super Hunting Shotgun |
+| Winchester | Winchester |
+| Bullpup | Bullpup |
+| Crossbow | Compound Crossbow |
+| LAW | L.A.W |
+| FlameThrower | FlameThrower |
+| Frag | Frag Grenade |
+| StunNade | Concussion Grenade |
+| PlaceMineWeapon | Placeable mines |
+| PlaceCalWeapon | Placeable .50Cal Heavy |
+
+Variants (DisabledVariants, and BannedWeapons/AllowedWeapons too). Each is sold as an upgrade of the gun next to it:
+
+| In the list | In game | Built on |
+|---|---|---|
+| BFG | BFG 9000 | L.A.W |
+| GoreCannon | Gore Cannon | L.A.W |
+| BowlingLauncher | Bowling Launcher | L.A.W |
+| Railgun | Railgun | Bullpup |
+| CryoCannon | Cryo Cannon | Compound Crossbow |
+| AxeVoid | Void Executioner | Axe |
+| EventHorizon | Event Horizon | Handcannon |
+| SingularityFrag | Singularity Grenades | Frag Grenade |
+| DiscoFrag | Disco Grenades | Frag Grenade |
+| Sunspot | Sunspot | 9mm Tactical |
+| TwinLasers | Twin Lasers | Dual 9mms |
+| HiveDarts | Hive Darts | Machine-Pistol |
+| GaleCannon | Gale Cannon | Shotgun |
+| BileBarrels | Bile Barrels | Hunting Shotgun |
+| PhaseRifle | Phase Rifle | Winchester |
+| SludgeThrower | Sludge Thrower | FlameThrower |
+| Inflator | Inflator | FlameThrower |
+| BoomerangBlade | Boomerang Blade | Knife |
+| GravityMaul | Gravity Maul | Broken Pipe |
+| FishBat | Fish | Broken Pipe |
+
+A gun's own upgrade keeps the gun's name in the lists: banning `Deagle` bans the Thunderclap too, and bTraderUpgrades
+turns them all off. What each one is called in game:
+
+| Gun | Its upgrade |
+|---|---|
+| Single | Wasp |
+| Dualies | Hellcats |
+| MachinePistol | Hornet |
+| DualMachinePistols | Swarm |
+| Deagle | Thunderclap |
+| Winchester | Deadeye |
+| Shotgun | Dragon's Breath |
+| BoomStick | Widowmaker |
+| Bullpup | Overdrive |
+| Crossbow | Stinger |
+| LAW | Hellfire |
+| FlameThrower | Blue Inferno |
+| Knife | Bloodletter |
+| Axe | Executioner |
+
+Specimens: SpecimenRules and SpecialMix know FleshPound (or FP), Siren, Scrake, Clot and Crawler by those words; any
+other specimen goes by its class name: ZombieStalker, ZombieGorefast, ZombieBloat, ZombieShade, ZombieWretch,
+ZombieBoss (the Patriarch), ZombieKingFleshpound, ZombieAbomination. EliteSpecimens takes class names only (ZombieClot,
+ZombieSiren...). PlayerSpecimens (Versus) takes the plain words: Clot, Crawler, Stalker, Gorefast, Bloat, Siren, Shade,
+Wretch, Fleshpound, Scrake.
 
 ## During a match: the admin panel
 

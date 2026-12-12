@@ -221,7 +221,7 @@ FemaleSuicide="%o shot herself in the foot."
 MaleSuicide="%o shot himself in the foot."
 
 [DamTypeDeagleExplode]
-DeathString="%o filled %k's body with shrapnel."
+DeathString="%k filled %o's body with shrapnel."
 FemaleSuicide="%o blew up."
 MaleSuicide="%o blew up."
 
@@ -252,7 +252,7 @@ FemaleSuicide="%o roasted herself alive."
 MaleSuicide="%o roasted himself alive."
 
 [DamTypeFrag]
-DeathString="%o filled %k's body with shrapnel."
+DeathString="%k filled %o's body with shrapnel."
 FemaleSuicide="%o blew up."
 MaleSuicide="%o blew up."
 
@@ -298,7 +298,7 @@ DeathString="%o was burned through by the King Fleshpound."
 DeathString="%o was crushed by the King Fleshpound."
 
 [DamTypeLAW]
-DeathString="%o annihilated %k."
+DeathString="%k annihilated %o."
 FemaleSuicide="%o blew up."
 MaleSuicide="%o blew up."
 
@@ -343,7 +343,7 @@ FemaleSuicide="%o shot herself in the foot."
 MaleSuicide="%o shot himself in the foot."
 
 [DamTypeShrapnel]
-DeathString="%o shredded %k with sharpnel."
+DeathString="%k shredded %o with shrapnel."
 FemaleSuicide="%o filled themselves with sharpnel wounds."
 MaleSuicide="%o filled themselves with sharpnel wounds."
 
@@ -356,7 +356,7 @@ MaleSuicide="%o went into a black hole."
 DeathString="%k drowned %o in sludge."
 
 [DamTypeStunNade]
-DeathString="%o filled %k's body with shrapnel."
+DeathString="%k filled %o's body with shrapnel."
 FemaleSuicide="%o grenaded her dumb self."
 MaleSuicide="%o grenaded his dumb self."
 
@@ -992,3 +992,7 @@ MaleSuicide="%o ate himself."
 [KFRulesMutator]
 FriendlyName="KF server rules"
 Description="(the game adds it for the server rules)"
+
+[SyringeFire]
+SuccessfulHealMessage="You healed "
+HealedByMessage="You were healed by "
