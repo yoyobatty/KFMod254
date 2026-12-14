@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-11
+Build of 2026-12-14
 
 
 WHAT YOU NEED
@@ -78,6 +78,12 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- New gun: the AK-47. It's in the trader at the Bullpup's price and works like it, so the Commando perk covers it and it counts toward the Commando's Bullpup damage. Its shots and reload sounds are made from KF's own gun recordings, so it sounds like it belongs.
+- The Python is back in the trader, single (500) and as a pair (1000), with a refinished model and new hold, kick, reload, draw and holster animations. Sharpshooter covers both. Its upgrade keeps 6 rounds now (it gave 9 before).
+- The AK-47, Python and Dual Pythons have trader upgrades, and show up in the admin panel's gun lists. New cheats: AK47 and Python (Arsenal gives the AK too).
+- Third community gun pack: new L85 textures and new third person and floor L85 models, a new first person chainsaw, and the Dualies draw and holster with their slides back when they're empty. With the light on the Dualies hold the right gun a bit differently, and the 9mm keeps its slide back when you switch the light on while empty.
+
+Earlier in 2026-12-11's build:
 - Syringe heals work online now. On a server the syringe could play its heal and not heal anybody.
   Now the needle lands when you aim at a teammate, even one who's moving, and you get KF1's
   messages: "You healed X" and "You were healed by X".
