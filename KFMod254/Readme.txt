@@ -78,6 +78,8 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- The AK-47 and Python now hold their barrels pointed at the crosshair, like the other guns. The AK sat far off to the right and the Python pointed a bit left before.
+- The AK-47's first shot now shows its kick. It used to get lost blending into the fire animation.
 - Zeds move with more variety. Clots and Wretches can walk with a slumped shoulder or reach out as they come at you, Clots, Wretches, Gorefasts and Stalkers have two new runs, and Clots and Wretches have a new grab and claw swing. The new attacks hit just like the old ones.
 - The AK-47 got a new model, new textures and new animations. They run at 60 fps now and both hands follow the gun properly.
 - The Python's firing animations have more weight in the wrist, forearm and fingers.
