@@ -78,6 +78,9 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Zeds move with more variety. Clots and Wretches can walk with a slumped shoulder or reach out as they come at you, Clots, Wretches, Gorefasts and Stalkers have two new runs, and Clots and Wretches have a new grab and claw swing. The new attacks hit just like the old ones.
+- The AK-47 got a new model, new textures and new animations. They run at 60 fps now and both hands follow the gun properly.
+- The Python's firing animations have more weight in the wrist, forearm and fingers.
 - New gun: the AK-47. It's in the trader at the Bullpup's price and works like it, so the Commando perk covers it and it counts toward the Commando's Bullpup damage. Its shots and reload sounds are made from KF's own gun recordings, so it sounds like it belongs.
 - The Python is back in the trader, single (500) and as a pair (1000), with a refinished model and new hold, kick, reload, draw and holster animations. Sharpshooter covers both. Its upgrade keeps 6 rounds now (it gave 9 before).
 - The AK-47, Python and Dual Pythons have trader upgrades, and show up in the admin panel's gun lists. New cheats: AK47 and Python (Arsenal gives the AK too).
