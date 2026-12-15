@@ -78,6 +78,8 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- New gun: Dual Handcannons, from the community gun pack. 500 in the trader and they weigh 8. Each one hits as hard as the single Handcannon, they fire in turn and hold 14 rounds. Sharpshooter covers them, they can be upgraded, and there's a DualHandcannons cheat.
+- The 9mm is held in the same spot as the Machine Pistol, and the Dual 9mms sit a bit lower and closer. The 9mm, Dual 9mms and Handcannons kick right away when you shoot instead of easing into it.
 - The trader sells the Machine Pistol, Dual Machine Pistols and Chainsaw now. The dual machine pistols cost 600 and weigh 8, twice the single one.
 - Fixed the trader not letting you buy newer guns on maps with their own full sale list. The buy check only looked at the first 25 items.
 - New AK-47 model with new textures, and new draw, put away and reload animations. It's more worn and scratched up now.

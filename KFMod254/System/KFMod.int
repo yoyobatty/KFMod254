@@ -1010,3 +1010,10 @@ PickupMessage="You got the AK-47"
 [AK47Rifle]
 Description="Scarred steel and red wood. A Commando rifle with open sights."
 ItemName="AK-47"
+
+[DualDeagle]
+Description="Two .50 calibre handcannons. Twice the fire rate and 14 rounds, but they're heavy and take a while to reload."
+ItemName="Dual Handcannons"
+
+[DualDeaglePickup]
+PickupMessage="You got the Dual Handcannons"
