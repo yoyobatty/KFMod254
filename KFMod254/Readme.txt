@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-14
+Build of 2026-12-15
 
 
 WHAT YOU NEED
@@ -78,6 +78,12 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- The trader sells the Machine Pistol, Dual Machine Pistols and Chainsaw now. The dual machine pistols cost 600 and weigh 8, twice the single one.
+- Fixed the trader not letting you buy newer guns on maps with their own full sale list. The buy check only looked at the first 25 items.
+- New AK-47 model with new textures, and new draw, put away and reload animations. It's more worn and scratched up now.
+- Arsenal cheat gives the chainsaw too.
+
+Earlier in 2026-12-14's build:
 - The AK-47 and Python now hold their barrels pointed at the crosshair, like the other guns. The AK sat far off to the right and the Python pointed a bit left before.
 - The AK-47's first shot now shows its kick. It used to get lost blending into the fire animation.
 - Zeds move with more variety. Clots and Wretches can walk with a slumped shoulder or reach out as they come at you, Clots, Wretches, Gorefasts and Stalkers have two new runs, and Clots and Wretches have a new grab and claw swing. The new attacks hit just like the old ones.
