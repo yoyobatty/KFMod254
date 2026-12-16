@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-15
+Build of 2026-12-16
 
 
 WHAT YOU NEED
@@ -78,6 +78,10 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Empty pistols keep their slides back now. The Dual Handcannons closed theirs again after the last shot, and the 9mm, Handcannon and Machine Pistol drew and holstered empty with the slide closed.
+- Swap away from the 9mm, Handcannon or Machine Pistol after the new magazine is in but before the slide closes, and the slide is still back when you draw it again.
+
+Earlier in 2026-12-15's build:
 - New gun: Dual Handcannons, from the community gun pack. 500 in the trader and they weigh 8. Each one hits as hard as the single Handcannon, they fire in turn and hold 14 rounds. Sharpshooter covers them, they can be upgraded, and there's a DualHandcannons cheat.
 - The 9mm is held in the same spot as the Machine Pistol, and the Dual 9mms sit a bit lower and closer. The 9mm, Dual 9mms and Handcannons kick right away when you shoot instead of easing into it.
 - The trader sells the Machine Pistol, Dual Machine Pistols and Chainsaw now. The dual machine pistols cost 600 and weigh 8, twice the single one.
