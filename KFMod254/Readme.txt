@@ -78,6 +78,16 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Picking up a second Handcannon gives you Dual Handcannons now, like the 9mm does. The trader swaps your Handcannon for the pair too and only charges for the second one.
+- The Dual Handcannons sit closer on screen, they looked tiny with small weapons on.
+- New pistol models file from That1Guy, with a mesh for the Dual Machine Pistols.
+- The empty gun animation no longer plays a few shots early when your ping is high.
+- A raged Fleshpound winds up his punches instead of hitting you on the first frame.
+- The chainsaw's alt fire can stun a Scrake.
+- A LAW rocket to the body kills a Siren at any difficulty or player count. Her scream shakes your screen half as long.
+- The flashlight and muzzle flash use a lot less memory on Direct3D 8 (the stock 3369 game). This should help with the crashes on big maps when you shoot or turn on the flashlight. I couldn't test it on D3D8 here, so tell me if you still crash.
+- The map editor no longer complains that it can't find KFCampaign.
+- Mappers: KFRandomSpawn has an ExtraPickups list, so random spawns can hold more than 11 pickups.
 - Headshots online line up better with what you see. On a server the zeds' heads used to be checked in their standing pose, so a walking or running zed's head sat in a different spot than on your screen. Melee's bigger head box also pushed the head's center around; it only makes the box bigger now.
 - Your own bullet hits and tracers show up as soon as the server says you hit. Online, quick taps used to show the hit one shot late.
 - A melee swing, burst or syringe heal you started right before switching weapons no longer goes off when you pull the weapon out again. The syringe could heal you out of nowhere when you drew it.
