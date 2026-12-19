@@ -78,6 +78,10 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Headshots online line up better with what you see. On a server the zeds' heads used to be checked in their standing pose, so a walking or running zed's head sat in a different spot than on your screen. Melee's bigger head box also pushed the head's center around; it only makes the box bigger now.
+- Your own bullet hits and tracers show up as soon as the server says you hit. Online, quick taps used to show the hit one shot late.
+- A melee swing, burst or syringe heal you started right before switching weapons no longer goes off when you pull the weapon out again. The syringe could heal you out of nowhere when you drew it.
+- Burning zeds near each other share one light, and there are no flame lights on low detail. A big burning group used to light up every zed in it and slow the game down.
 - Start wave is on the admin panel's Rules (live) page, under Waves. You can change it before wave 1 starts. After that, use Set the next wave on the Game tab.
 - ?InitialWave=7 and ?RulesSet=InitialWave=7 work in the URL and in a map vote game's Options now, so a "QuickMatch" vote that starts on wave 7 works. Before, they did nothing.
 
