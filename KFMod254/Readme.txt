@@ -78,6 +78,10 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Grass, trees, wire fences, ferns and lamps with glass light up in your flashlight now. They used to stay black in the beam on most maps.
+- Windows, tanks, lava and dirty water don't turn into a solid white or green sheet anymore when you shine on them (KF-Net, KF-Horztal, KF-Heresy and KF-ResidentEvilRevised had it). Lava and tanks did it under other players' flashlights and on Direct3D 11 too, that's fixed as well.
+- No more rainbow stripes in the beam over see-through water, and the camera monitors in KF-TheHive251 stopped flashing while your light is on.
+- Turning on the flashlight could crash the game on KF-BikiniBottoM, KF-Departed, KF-Camping-v3 and a few other maps. That's fixed.
 - Explosions and fire fade out where they meet the floor or a wall. They used to stop at a hard straight line. It's on by default, and the check box is Soft Explosions and Fire in Settings > Display if you want it off. It costs a little frame rate while something is burning or blowing up.
 - It needs Direct3D 9, or Direct3D 11 on OldUnreal's 3374 patch. On Direct3D 8 and OpenGL nothing changes. Most grey smoke still has its line.
 

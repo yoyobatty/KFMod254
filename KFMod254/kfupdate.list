@@ -74,7 +74,7 @@ e863d4ddd17aeea3fb5fcff21fa9598ccb2588aa	2697738	Music/KFSIN6.ogg
 04996147ddd2313d1d61f7e0e15ba34ceaa0fab1	3666229	Music/KFSIN8.ogg
 a800236ba88880ea231d577b9c73e2db2cc0d2ee	1432717	Music/KFSIN9.ogg
 3f4fbef18a5c4b42fe12ac39fee159b9f08196d7	157	Play KF.bat
-de9f3423acf7ab32a03d36268c8361b9f8e69ab8	42814	Readme.txt
+236458f80e7aa27d1171c08fccb218733bae6859	43512	Readme.txt
 9d31ab44b65ffe81c179c8b2ce3e5bc40a9f2fdb	10952	ServerRules.txt
 2f25a403f8986d4573d18a3d517b0d5e247b978a	227754	Sounds/2K4MenuSounds.uax
 5a4c1796714b746b79fa0d1ca43ccc4fb6e5de57	5469933	Sounds/AmbOutside.uax
@@ -134,7 +134,7 @@ e7eafe8d7e79692a5adfd4e6cddc376fab76d2fc	25166	System/KFMod.ucl
 e8865d73763c5be1e99ecc53d4ce1ed6a18505b9	457	System/KFMonsterVS.ucl
 c86a27b12ef55398b1891c68ae5119987daceb4c	364	System/KFS-CrashSP.ucl
 6fbf3304b4ebc11d5d31db03c8bbcd55ac10672a	353	System/KFTorch.int
-09f8f50ef0e2fba8f5e44f966f54e8fe28b0ea88	480693	System/KFTorch.u
+c8c65e1eeeebd5b4d6b701a49e216e9eb6258369	512112	System/KFTorch.u
 8a43476fc1be3510507a4203b29fdf118aa4e723	503	System/KFTorch.ucl
 ac50d28b2e02e480ffb620116f1632529e0a9d8a	1396718	System/KFTorchTex.u
 bb915fc19eb9bbc73f36657364257172ec9554ba	455894	System/SoftParticles.u
