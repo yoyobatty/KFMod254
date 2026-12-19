@@ -388,6 +388,8 @@ TorchDetail.Caption="Shadowed Flashlight"
 TorchDetail.Hint="Your own flashlight lights everything it reaches, with shadows behind whatever stands in the beam. Direct3D 9 and 8 only. Costs some frame rate while it is on."
 VividDetail.Caption="Vivid Colours"
 VividDetail.Hint="Strong colours stand out more: fire, blood and lights are richer against the dark. Direct3D only."
+SoftParticlesDetail.Caption="Soft Explosions and Fire"
+SoftParticlesDetail.Hint="Explosions and fire fade out where they meet a wall or the floor instead of stopping at a straight line. Direct3D 9 and 11 only."
 
 [KFTab_MidGameHelp]
 NextHint.Caption="Next Hint"

@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-18
+Build of 2026-12-19
 
 
 WHAT YOU NEED
@@ -78,6 +78,10 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Explosions and fire fade out where they meet the floor or a wall. They used to stop at a hard straight line. It's on by default, and the check box is Soft Explosions and Fire in Settings > Display if you want it off. It costs a little frame rate while something is burning or blowing up.
+- It needs Direct3D 9, or Direct3D 11 on OldUnreal's 3374 patch. On Direct3D 8 and OpenGL nothing changes. Most grey smoke still has its line.
+
+Earlier in 2026-12-18's build:
 - Picking up a second Handcannon gives you Dual Handcannons now, like the 9mm does. The trader swaps your Handcannon for the pair too and only charges for the second one.
 - The Dual Handcannons sit closer on screen, they looked tiny with small weapons on.
 - New pistol models file from That1Guy, with a mesh for the Dual Machine Pistols.
