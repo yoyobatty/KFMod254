@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-16
+Build of 2026-12-18
 
 
 WHAT YOU NEED
@@ -78,6 +78,10 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Start wave is on the admin panel's Rules (live) page, under Waves. You can change it before wave 1 starts. After that, use Set the next wave on the Game tab.
+- ?InitialWave=7 and ?RulesSet=InitialWave=7 work in the URL and in a map vote game's Options now, so a "QuickMatch" vote that starts on wave 7 works. Before, they did nothing.
+
+Earlier in 2026-12-16's build:
 - Empty pistols keep their slides back now. The Dual Handcannons closed theirs again after the last shot, and the 9mm, Handcannon and Machine Pistol drew and holstered empty with the slide closed.
 - Swap away from the 9mm, Handcannon or Machine Pistol after the new magazine is in but before the slide closes, and the slide is still back when you draw it again.
 
