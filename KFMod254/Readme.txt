@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-19
+Build of 2026-12-20
 
 
 WHAT YOU NEED
@@ -78,6 +78,13 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Bots take the lift with you now. They walk in behind you, leave you the button, and get out of your way on the other floor. If one misses it, he calls the lift back and comes after you.
+- Fixed lifts on older maps where a button left its floor with the lift, so you couldn't call it back (KF-Mall, KF-Net, KF-THS25 and more). KF-TheHive251's lift took 50 seconds one way, now it's under 3.
+- Specimens don't get stuck at the closed lift doors on KF-Offices anymore. Stand around in a parked lift for more than 5 seconds and they look for another way.
+- Bots find their way around KF-Mall, KF-Mall2 and KF-TheHive251 again. They thought nearly every path on those maps was shut.
+- The flashlight with shadows, muzzle flash light, bloom, hit blur and burning walls work on Direct3D 11 and AntiDrv with OldUnreal's 3374 patch. They were off or looked wrong there.
+
+Earlier in 2026-12-19's build:
 - Grass, trees, wire fences, ferns and lamps with glass light up in your flashlight now. They used to stay black in the beam on most maps.
 - Windows, tanks, lava and dirty water don't turn into a solid white or green sheet anymore when you shine on them (KF-Net, KF-Horztal, KF-Heresy and KF-ResidentEvilRevised had it). Lava and tanks did it under other players' flashlights and on Direct3D 11 too, that's fixed as well.
 - No more rainbow stripes in the beam over see-through water, and the camera monitors in KF-TheHive251 stopped flashing while your light is on.
