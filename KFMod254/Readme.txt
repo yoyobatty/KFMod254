@@ -78,6 +78,7 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Zeds get through teleporter hubs too, on maps like KF-LaCasa-NoKidYa, KF-BlkOpsRez and KF-Mahloeeh-OldTunnel. Before, they could walk at the far teleporter forever or go round and round teleporters that share a name.
 - Zeds no longer pile up at teleporters on maps that chain them, like KF-Chronic. One that landed on a teleporter never went through to the next one and blocked the spot for everyone after it.
 - The lobby has a View Map button, like ScrN's. It hides the lobby so you can fly round the map before the game starts. Press Esc to get the lobby back.
 - Bots take the lift with you now. They walk in behind you, leave you the button, and get out of your way on the other floor. If one misses it, he calls the lift back and comes after you.
