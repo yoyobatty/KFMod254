@@ -78,6 +78,7 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- The lobby has a View Map button, like ScrN's. It hides the lobby so you can fly round the map before the game starts. Press Esc to get the lobby back.
 - Bots take the lift with you now. They walk in behind you, leave you the button, and get out of your way on the other floor. If one misses it, he calls the lift back and comes after you.
 - Fixed lifts on older maps where a button left its floor with the lift, so you couldn't call it back (KF-Mall, KF-Net, KF-THS25 and more). KF-TheHive251's lift took 50 seconds one way, now it's under 3.
 - Specimens don't get stuck at the closed lift doors on KF-Offices anymore. Stand around in a parked lift for more than 5 seconds and they look for another way.

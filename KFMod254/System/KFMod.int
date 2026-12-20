@@ -527,6 +527,7 @@ PickupMessage="You got the Gravity Maul!"
 [HUDKillingFloor]
 YouveWonTheMatch="Your squad survived! "
 YouveLostTheMatch="Squad eliminated."
+LobbyHint="Press ESC to go back to the lobby"
 
 [HUDKillingFloorSP]
 YouveWonTheMatch="Mission Complete."

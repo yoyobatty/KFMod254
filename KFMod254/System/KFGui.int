@@ -420,6 +420,8 @@ Options.Caption="Options"
 Options.Hint="Change game settings."
 ReadyButton.Caption="Ready"
 ReadyButton.Hint="Click to indicate you are ready to play"
+ViewMap.Caption="View Map"
+ViewMap.Hint="Look around the map. Press Escape to come back to the lobby."
 
 [LobbyMenu]
 BotComboBox1.Caption="                                   Bot Control"
