@@ -78,6 +78,15 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Zeds soaked in flamethrower fuel don't melt anymore. Fire is meant to hurt them 1.6x, but that stacked up again every second. The same went for burning a frozen zed.
+- Scrakes keep their difficulty damage after the first saw attack.
+- Doors weld at full speed again a second after a zed's last hit. One hit used to halve it for the rest of the match.
+- Ammo boxes don't come back while a player or bot can see the spot, same as weapons.
+- Stalkers stop glowing red once the Commando is far enough away, or their head is off.
+- Regeneration works right away when you turn it on in the middle of a match.
+- The left machine pistol shoots straight now. Its shots started off to one side.
+- The +cash popup fades out.
+- Killing the Clot that's holding you lets you go, unless another one has you too.
 - Start waves past the last wave work now. In a normal match, starting on 12 won it for you on the spot, and 13 or later went on forever with no boss. The start wave now stops at the boss wave, or the last wave with the boss off.
 - Endless and Zombies show the server's rules when the match starts.
 - Endless and Zombies use the bots you picked in the lobby.
