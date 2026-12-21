@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-20
+Build of 2026-12-21
 
 
 WHAT YOU NEED
@@ -78,6 +78,14 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Start waves past the last wave work now. In a normal match, starting on 12 won it for you on the spot, and 13 or later went on forever with no boss. The start wave now stops at the boss wave, or the last wave with the boss off.
+- Endless and Zombies show the server's rules when the match starts.
+- Endless and Zombies use the bots you picked in the lobby.
+- Filling up on ammo without enough cash only takes what the rounds cost. One LAW rocket used to take all your cash.
+- The damage splash on your screen shows for small hits too, and stays longer for big ones.
+- Dead players' bodies are cleared off dedicated servers after 1 second, not 5.
+
+Earlier in 2026-12-20's build:
 - Zeds get through teleporter hubs too, on maps like KF-LaCasa-NoKidYa, KF-BlkOpsRez and KF-Mahloeeh-OldTunnel. Before, they could walk at the far teleporter forever or go round and round teleporters that share a name.
 - Zeds no longer pile up at teleporters on maps that chain them, like KF-Chronic. One that landed on a teleporter never went through to the next one and blocked the spot for everyone after it.
 - The lobby has a View Map button, like ScrN's. It hides the lobby so you can fly round the map before the game starts. Press Esc to get the lobby back.
