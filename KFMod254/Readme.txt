@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-21
+Build of 2026-12-22
 
 
 WHAT YOU NEED
@@ -78,6 +78,26 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Vote page: Esc, Vote. Pick the next map, the next match's rules and the next difficulty, and see who voted for what. It works during a match and at the end of one.
+- You can change the difficulty of the match you're in too. More than half of the players have to want it, and it changes when the next wave starts.
+- End trader time early: press N in the break, or Esc, End trader time. Once more than half of the living players want it the trader closes in 10 seconds. Playing alone it's 6 seconds.
+- Server owners can turn each vote off in the server rules (Voting).
+- The voice menu plays Killing Floor voices for everyone. It used UT2004's menu and voices before.
+- The number keys take out your strongest gun first, then the next one down, like KF1. 5 is still the Syringe, then the Welder.
+- Sights stay in the middle while you walk and aim. Shots kick and shake the view less when you're zoomed in.
+- The crossbow kicks half as hard, and walking doesn't shake the view on every shot anymore. Same for the upgraded one.
+- The Bullpup zooms in 2.2x now, not 4.6x.
+- Your gun doesn't disappear anymore when you sell it, or when you switch guns during a quick heal or grenade throw.
+- The view doesn't get stuck crooked anymore after a grenade throw or a Siren dying in the middle of her scream.
+- Spectating bots is smooth, the view used to shake.
+- An upgraded gun on the floor shows its upgrade and tells you its name when you pick it up. It keeps its special ammo too.
+- Picking up a Python while you hold a Handcannon doesn't turn both into Dual Handcannons.
+- The AK-47 and Python models are cleaned up. On the floor they have the right model and size, and pulse red like the other guns.
+- Maps and files you get from a host while joining download a lot faster. UT2004 limits that to 10 or 20 KB a second out of the box. Update KFMod254.bat raises the limit for you, and the host needs the update too.
+- The LAN tab keeps servers in the list. They used to blink in and out. Servers you joined by IP over Hamachi or another VPN show up there too.
+- Play KF.bat starts the 64-bit game if you have our engine patch for UT2004. Without it, it starts the normal one like before.
+
+Earlier in 2026-12-21's build:
 - Zeds soaked in flamethrower fuel don't melt anymore. Fire is meant to hurt them 1.6x, but that stacked up again every second. The same went for burning a frozen zed.
 - Scrakes keep their difficulty damage after the first saw attack.
 - Doors weld at full speed again a second after a zed's last hit. One hit used to halve it for the rest of the match.

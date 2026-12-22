@@ -1,4 +1,11 @@
 @ECHO OFF
+CD /D "%~dp0"
 SET MOD_NAME=KFMod254
-COPY system\%MOD_NAME%.log System\%MOD_NAME%.old.log
-START ..\system\ut2004.exe %1 %2 %3 %4 %5 %6 %7 %8 %9 -MOD=%MOD_NAME%
+IF EXIST System\%MOD_NAME%.log COPY /Y System\%MOD_NAME%.log System\%MOD_NAME%.old.log >NUL
+REM With the UT2004 engine patch installed this starts the 64-bit game in SystemPatched.
+IF EXIST "..\SystemPatched\UT2004.exe" IF EXIST "..\play-kfmod254.bat" (
+CALL "..\play-kfmod254.bat" %*
+EXIT /B
+)
+CD ..\System
+START "" UT2004.exe %* -MOD=%MOD_NAME%

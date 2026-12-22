@@ -4,7 +4,7 @@ In the host and solo menus, the Game Rules tab (with View Advanced Options ticke
 the game's own settings; its button says the rule set in a few words and opens the rules page: preset cards, the
 categories (Economy, Trader, Loadout, Specimens, Waves, Boss, Players, Rewards, Elites, Fun, Feedback, Cash sharing,
 Variety, Versus), each setting with its own control (sliders in percent, checklists of guns and specimens), what differs from
-Classic marked, and what players will read. The preset vote is on the host menu's Server Rules tab. Web admin lists
+Classic marked, and what players will read. The four votes players can start are in the Voting category. Web admin lists
 every setting. They work in all four modes (Survival, Endless, Zombies, Versus).
 They are saved in `KFServerRules.ini` in the game's own System folder (`...\Unreal Tournament 2004\System`, next to
 `KFStats.ini`), section `[KFMod.KFServerRules]`. With nothing set, the game plays as it did before.
@@ -13,6 +13,7 @@ Order they are applied in: the ini, then the preset (the vote's pick, else `?Pre
 the map's `MapRules` line, then settings given one by one on the URL (`?KillCashScale=2?BannedWeapons=LAW,BFG`, any
 setting in the table but `Preset`), then the URL's `?RulesSet=Name=Value;Name=Value`, then the random rolls. URL values
 last for that match only and are not saved to the ini.
+A difficulty the players voted for goes on top of all of that, for that one match.
 
 ## The settings (default in brackets)
 
@@ -52,7 +53,10 @@ last for that match only and are not saved to the ini.
 | Cash sharing | bCashToss [True], TossLimitPerWave [0], CashSplit [0 equally, 1 by kills, 2 no pool] | |
 | Variance | WaveModChance [0], WaveMods [""] | wave modifiers: Fast, Sirens, LowGravity, NoTrader, Headshots, Darkness, BigHeads, ClotRush, FleshpoundParade, NoHealing |
 | | Preset ["Classic"] | built in: Classic, Hardcore, Arcade, MeleeOnly, PistolsOnly, BigSpender |
-| | bPresetVote [False] | at a match's end players vote the next preset: `VotePreset Name` |
+| Voting | bVoteRules [True] | players vote for the next match's rules on the vote page (Esc, Vote). VotePresets lists the ones to offer, empty for all |
+| | bVoteDifficulty [True] | players vote for the next match's difficulty |
+| | bVoteDifficultyNow [True] | players change this match's difficulty, from the next wave on. Needs more than half of them. Not in Zombies, Versus or story maps |
+| | bVoteEndTrader [True] | players end trader time early. Needs more than half of the living ones |
 | Versus | SpecimenSpawnDelay [8] | seconds a specimen player waits to rise again after dying |
 | | PlayerSpecimens [""] | what specimen players may rise as: `Clot,Crawler,Stalker,Gorefast,Bloat,Siren,Shade,Wretch,Fleshpound,Scrake`. Empty: they pick from what each wave sends (number keys or next/previous weapon while dead), and one of them gets the wave's Fleshpound or Scrake from wave 2 |
 | | bBotSpecimens [True] | AI specimens fill the specimen side up to the survivors' size |
@@ -172,6 +176,16 @@ SpecimenRules=ZombieFleshPound:Health=1.5
 Set=SpecimenSpeedScale=1.4
 Set=WaveModChance=0.3
 ```
+
+A preset of your own can have a Help= line, the vote page shows it under the name:
+
+```
+[Speedy KFServerRulePreset]
+Help=Fast zeds and wave twists
+Set=SpecimenSpeedScale=1.4
+```
+
+bPresetVote is gone. An old ini or URL that still has it does no harm.
 
 ## Players see it
 
