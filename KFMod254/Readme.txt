@@ -78,6 +78,7 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- The Bullpup and Winchester play their idle animation while you aim. The sway is small, you'll mostly see it on the Bullpup.
 - Vote page: Esc, Vote. Pick the next map, the next match's rules and the next difficulty, and see who voted for what. It works during a match and at the end of one.
 - You can change the difficulty of the match you're in too. More than half of the players have to want it, and it changes when the next wave starts.
 - End trader time early: press N in the break, or Esc, End trader time. Once more than half of the living players want it the trader closes in 10 seconds. Playing alone it's 6 seconds.
