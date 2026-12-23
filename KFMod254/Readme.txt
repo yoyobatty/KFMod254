@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-22
+Build of 2026-12-23
 
 
 WHAT YOU NEED
@@ -78,6 +78,18 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- The Field Medic does 25% more damage with Machine Pistols and reloads them 25% faster.
+- Quick melee (V) works in every mode now, not just Zombies. It's a knife stab with any gun in your hands.
+- Mark a zed, an item or a spot for your team with Z. Everyone on your team sees it for 5 seconds with your name and how far it is.
+- Lock your guns with L. Nobody can take what you drop while it's on, and you can't take anyone else's either.
+- Everyone on the team sees when someone picks up another player's gun, and what it's worth.
+- If your game crashes or you drop out during a wave, come back before it ends and you get your health, armour, guns and ammo back where you left. It doesn't work if you were dead or down, or in Versus.
+- Settings > Game has Switch To New Guns. Untick it and a gun you buy or pick up stays out of your hands.
+- If you already use Z or L for something else, yours stays. Set the new ones in Settings > Input > Configure Controls, at the bottom under Killing Floor.
+- An admin revive with gear gives an upgraded gun all of its ammo back.
+- A lot of these come from ScrN Balance by PooSH, who did them first for the retail game. Thanks!
+
+Earlier in 2026-12-22's build:
 - The Bullpup and Winchester play their idle animation while you aim. The sway is small, you'll mostly see it on the Bullpup.
 - Vote page: Esc, Vote. Pick the next map, the next match's rules and the next difficulty, and see who voted for what. It works during a match and at the end of one.
 - You can change the difficulty of the match you're in too. More than half of the players have to want it, and it changes when the next wave starts.

@@ -464,6 +464,8 @@ GameZombiesSprint.Caption="Zombies Sprint"
 GameZombiesSprint.Hint="On: in every mode you lower and tilt your gun while sprinting, and it bobs harder, as in Zombies mode. Zombies mode always has it."
 GameDamageNumbers.Caption="Show damage dealt"
 GameDamageNumbers.Hint="The damage of each of your hits floats up from what you hit."
+SwitchText="Switch To New Guns"
+SwitchHint="On: a better gun you buy or pick up comes straight to your hands. Off: you keep holding what you have."
 
 [KFRulesPage]
 EditedText=" (edited): "

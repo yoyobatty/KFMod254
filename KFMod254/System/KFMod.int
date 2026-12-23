@@ -528,6 +528,7 @@ PickupMessage="You got the Gravity Maul!"
 YouveWonTheMatch="Your squad survived! "
 YouveLostTheMatch="Squad eliminated."
 LobbyHint="Press ESC to go back to the lobby"
+GunsLockedText="Guns locked"
 
 [HUDKillingFloorSP]
 YouveWonTheMatch="Mission Complete."
@@ -644,6 +645,10 @@ ShopBootMsg="You can't stay in this shop after closing"
 HasWeaponMsg="You already have this weapon"
 NoCarryMoreMsg="You can not carry this weapon"
 ShopItBase="Press 'USE' key to TRADE"
+TheirLockMsg="locked their guns"
+YourLockMsg="Unlock your guns to take someone else's"
+LockOnMsg="Your guns are locked. Nobody can take what you drop"
+LockOffMsg="Your guns are unlocked"
 
 [KFMessageTrigger]
 Message="My Message"
@@ -703,7 +708,7 @@ EarnedString="You have qualified for %v !"
 
 [KFVetFieldMedic]
 VeterancyName="Field Medic"
-VeterancyDescription="|MEDIC ||+150% recharge rate with med-syringe|+100% potency of medical injections|+25% player movement speed|+50% reduction in recoil movement penalty|-75% damage from bloat bile|-50% damage from siren scream|-20% damage taken from all damage types|+75% better armour|Healing grenades"
+VeterancyDescription="|MEDIC ||+150% recharge rate with med-syringe|+100% potency of medical injections|+25% player movement speed|+50% reduction in recoil movement penalty|-75% damage from bloat bile|-50% damage from siren scream|-20% damage taken from all damage types|+75% better armour|Healing grenades|+25% damage and +25% faster reloading with Machine Pistols"
 VeterancyRequirement="|REQUIREMENTS:||- Heal at least 1,000 hitpoints on your team-mates"
 
 [KFVetFirebug]
