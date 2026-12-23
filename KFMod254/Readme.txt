@@ -78,6 +78,7 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Other players see your AK-47 the right way up. It was upside down, backwards and half size in your hands.
 - Your hands don't turn into UT2004's plain default texture anymore. You got that with the fists, the concussion grenade, Dual Handcannons, Twin Lasers, Event Horizon and Hive Darts, and with upgraded pistols and machine pistols.
 - The Field Medic does 25% more damage with Machine Pistols and reloads them 25% faster.
 - Quick melee (V) works in every mode now, not just Zombies. It's a knife stab with any gun in your hands.
