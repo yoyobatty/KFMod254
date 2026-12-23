@@ -78,6 +78,7 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Your hands don't turn into UT2004's plain default texture anymore. You got that with the fists, the concussion grenade, Dual Handcannons, Twin Lasers, Event Horizon and Hive Darts, and with upgraded pistols and machine pistols.
 - The Field Medic does 25% more damage with Machine Pistols and reloads them 25% faster.
 - Quick melee (V) works in every mode now, not just Zombies. It's a knife stab with any gun in your hands.
 - Mark a zed, an item or a spot for your team with Z. Everyone on your team sees it for 5 seconds with your name and how far it is.
