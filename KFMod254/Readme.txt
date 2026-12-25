@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-23
+Build of 2026-12-24
 
 
 WHAT YOU NEED
@@ -78,6 +78,11 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Props don't go through walls and floors anymore. Shoot, kick or blow up a crate or a barrel and it stays in the room. It works for props squeezed under a bench too.
+- Some light props don't fly as far as they used to. The extra distance came from the same bug, they were jumping way over their top speed.
+- Vehicles and the plain UT2004 physics props on some maps can still go through.
+
+Earlier in 2026-12-23's build:
 - Other players see your AK-47 the right way up. It was upside down, backwards and half size in your hands.
 - Your hands don't turn into UT2004's plain default texture anymore. You got that with the fists, the concussion grenade, Dual Handcannons, Twin Lasers, Event Horizon and Hive Darts, and with upgraded pistols and machine pistols.
 - The Field Medic does 25% more damage with Machine Pistols and reloads them 25% faster.
