@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-24
+Build of 2026-12-25
 
 
 WHAT YOU NEED
@@ -78,6 +78,10 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Bloom doesn't turn bright maps white anymore. KF-Baldi was the worst, you couldn't even see the bricks on the walls. The glow backs off now when a lot of the screen is bright.
+- Lamps, signs and windows on dark maps still glow. Really big bright windows glow a bit less than before.
+
+Earlier in 2026-12-24's build:
 - Props don't go through walls and floors anymore. Shoot, kick or blow up a crate or a barrel and it stays in the room. It works for props squeezed under a bench too.
 - Some light props don't fly as far as they used to. The extra distance came from the same bug, they were jumping way over their top speed.
 - Vehicles and the plain UT2004 physics props on some maps can still go through.
