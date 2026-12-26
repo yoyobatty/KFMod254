@@ -78,6 +78,10 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- The Railgun has new effects to go with its new model. A shot is a white flash that turns teal, with rings and two coils opening up around it and sparks left hanging in the air. You can see it from your own eyes now, the old one barely showed.
+- Its coils glow with the charge. Shooting drains the glow and slows the rotors down, then it all builds back up. The glow gets dimmer while you aim.
+- Zeds light up where the slug goes through them. Walls get molten sparks and a red hot hole that cools down into a burn mark.
+- Other players don't see the Railgun throw out a shell casing anymore. Damage and fire rate are the same.
 - Bricks and props about that size don't go weightless anymore when you blow them up. In a big pile of bricks, more than half of them could lose their gravity. That came from the wall fix in the 2026-12-24 build.
 
 Earlier in 2026-12-25's build:
