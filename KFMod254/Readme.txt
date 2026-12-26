@@ -78,6 +78,7 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Props lying in a big pile don't jump around anymore when you play online. They kept rising out of the pile and getting put back every few seconds, and it never stopped.
 - The Railgun has new effects to go with its new model. A shot is a white flash that turns teal, with rings and two coils opening up around it and sparks left hanging in the air. You can see it from your own eyes now, the old one barely showed.
 - Its coils glow with the charge. Shooting drains the glow and slows the rotors down, then it all builds back up. The glow gets dimmer while you aim.
 - Zeds light up where the slug goes through them. Walls get molten sparks and a red hot hole that cools down into a burn mark.
