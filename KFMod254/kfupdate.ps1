@@ -3,6 +3,7 @@
 #
 #   Update KFMod254.bat            update now
 #   Update KFMod254.bat -Check     only say what would change
+#   Update KFMod254 Dev.bat        the newest test build instead (the repo's dev branch)
 #
 # Where: the bat can sit in the KFMod254 folder, in the UT2004 folder (KFMod254 is made there) or anywhere else, say
 # Downloads: then the script looks for UT2004 itself (Steam libraries, the CD/DVD install's registry entry, the usual
@@ -34,7 +35,7 @@ $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $Prefix = 'KFMod254/'                          # the folder's path in the repo
 $KeepEdited = @('.bat', '.ini')                # files people change by hand
-$Updater = @('kfupdate.ps1', 'Update KFMod254.bat', 'update.sh')   # always replaced, never kept
+$Updater = @('kfupdate.ps1', 'Update KFMod254.bat', 'Update KFMod254 Dev.bat', 'update.sh')   # always replaced, never kept
 # the build's settings templates and the player's files the game made from them
 $Templates = [ordered]@{ 'System/default.ini' = 'System\KFMod254.ini'; 'System/defuser.ini' = 'System\KFMod254User.ini' }
 
@@ -339,7 +340,8 @@ try {
     $list = (New-Object Net.WebClient).DownloadString("$Raw/$Repo/$($commit.sha)/$($Prefix)kfupdate.list")
     if ($list -match '^# (.+?)\r?\n') { $title = $Matches[1] }
 } catch { }
-Write-Host "Newest build: $title"
+if ($Branch -eq 'dev') { Write-Host "Newest test build: $title (Update KFMod254.bat puts you back on the normal one)" }
+else { Write-Host "Newest build: $title" }
 
 $state = Read-State
 $want = @($tree.tree | Where-Object { $_.type -eq 'blob' -and $_.path.StartsWith($Prefix) })

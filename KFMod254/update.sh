@@ -4,6 +4,7 @@
 #
 #   bash update.sh            update now
 #   bash update.sh --check    only say what would change
+#   bash update.sh --dev      the newest test build instead (a plain update puts you back on the normal one)
 #
 # Put it in your KFMod254 folder, or in your UT2004 folder (KFMod254 gets made there).
 # How it works: the build's file list (KFMod254/kfupdate.list) gives every file's git hash. The script hashes the local
@@ -24,10 +25,11 @@ main() {
     while [ $# -gt 0 ]; do
         case "$1" in
             --check|-Check) check=1 ;;
+            --dev|-Dev) branch=dev ;;
             --repo) repo="$2"; shift ;;
             --api) api="$2"; shift ;;
             --raw) raw="$2"; shift ;;
-            *) echo "unknown option: $1 (use --check)"; return 2 ;;
+            *) echo "unknown option: $1 (use --check or --dev)"; return 2 ;;
         esac
         shift
     done
@@ -59,7 +61,11 @@ main() {
     fi
     local title
     title="$(printf '%s\n' "$list" | sed -n 's/^# //p' | head -n 1)"
-    echo "Newest build: $title"
+    if [ "$branch" = dev ]; then
+        echo "Newest test build: $title (bash update.sh puts you back on the normal one)"
+    else
+        echo "Newest build: $title"
+    fi
 
     # the hashes this script left last time: path -> sha size mtime kept
     declare -A st_sha st_size st_time st_kept
@@ -96,7 +102,7 @@ main() {
         hand=0
         ext="${path##*.}"; ext="${ext,,}"
         case "$path" in
-            kfupdate.ps1|'Update KFMod254.bat'|update.sh) ;;
+            kfupdate.ps1|'Update KFMod254.bat'|'Update KFMod254 Dev.bat'|update.sh) ;;
             *) { [ "$ext" = bat ] || [ "$ext" = ini ]; } && hand=1 ;;
         esac
         # 1: hand-edited (it differs from what this updater put there last time): the new one goes to .new

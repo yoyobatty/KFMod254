@@ -39,16 +39,26 @@ Good to know:
 Prefer it by hand? Code > Download ZIP on this page, and extract the `KFMod254` folder into your UT2004 folder, next
 to UT2004's own `System` folder (for example `C:\UT2004\KFMod254\`).
 
+## Test builds
+
+`Update KFMod254.bat` gets the normal build, the one servers should run. New stuff goes out as a test build first. Those
+come out more often and can have bugs.
+
+To try one, double-click `Update KFMod254 Dev.bat` in your `KFMod254` folder. It's also in the downloads of every
+Pre-release on the [Releases](https://github.com/yoyobatty/KFMod254/releases) page. To go back, run `Update KFMod254.bat`.
+
+Everyone on a server needs the same build, so go back to the normal one before you join a server that runs it.
+
 ## Linux
 
 Same idea with [`update.sh`](KFMod254/update.sh) (needs `curl`, which most systems have). Put it in your UT2004 folder
 (a new install: KFMod254 gets made there) or in your `KFMod254` folder, and run `bash update.sh`.
 `bash update.sh --check` only lists what would change. After the first run, update with `bash update.sh` in your
-`KFMod254` folder.
+`KFMod254` folder. `bash update.sh --dev` gets the newest test build.
 
 To play, start the game from your UT2004 `System` folder with `-mod=KFMod254`. Folder names are case-sensitive on
 Linux, so keep it `KFMod254`.
 
 ## What's new
 
-The top of `KFMod254\Readme.txt`, and the [Releases](https://github.com/yoyobatty/KFMod254/releases) page (one release per build).
+The top of `KFMod254\Readme.txt`, and the [Releases](https://github.com/yoyobatty/KFMod254/releases) page (one release per build, test builds are marked Pre-release).
