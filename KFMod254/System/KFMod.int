@@ -839,7 +839,7 @@ Description="a mine. "
 ItemName="Press [FIRE] to drop"
 
 [Railgun]
-Description="A Horzine prototype railgun on a Bullpup's frame. Each slug goes through everything in its line to the wall."
+Description="A Horzine prototype railgun. Two spinning rotors charge every slug, and each slug goes through everything in its line to the wall."
 ItemName="Railgun"
 
 [RailgunAmmo]

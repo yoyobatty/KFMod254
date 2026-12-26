@@ -78,6 +78,10 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- The Railgun has its own model and animations now. It used to be a Bullpup with different colours. The two rotors on it spin, and the screen on the side counts your slugs and fills up while it charges.
+- The Railgun does the same damage at the same speed as before. Reloading with a slug still in it takes about a quarter of a second longer.
+- Left handed guns work now. The whole gun is mirrored, with the aiming, the reloads, the shell casings and the melee swings. Before this the right hand gun just got shoved over to the left. Pick your side in Settings > Player > Weapon Hand.
+- With Weapon Hand on Hidden, the fish doesn't float in front of you anymore, and the flamethrower and Twin Lasers fire from in front of you.
 - Bloom doesn't turn bright maps white anymore. KF-Baldi was the worst, you couldn't even see the bricks on the walls. The glow backs off now when a lot of the screen is bright.
 - Lamps, signs and windows on dark maps still glow. Really big bright windows glow a bit less than before.
 
