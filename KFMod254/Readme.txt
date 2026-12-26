@@ -78,6 +78,7 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- The Patriarch doesn't stop for a moment anymore when he double jumps on his way to heal. The claw swing from the last test build did that, now he keeps running while he swings.
 - The Patriarch swings his claw when he knocks a prop out of his way and when he double jumps. He had no animation for either before. The swing can hit you if you're close.
 - Props lying in a big pile don't jump around anymore when you play online. They kept rising out of the pile and getting put back every few seconds, and it never stopped.
 - The Railgun has new effects to go with its new model. A shot is a white flash that turns teal, with rings and two coils opening up around it and sparks left hanging in the air. You can see it from your own eyes now, the old one barely showed.
