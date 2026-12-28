@@ -78,6 +78,8 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- Fog looks right inside shock waves now. On foggy maps like KF-Manor the trees and buildings behind a blast went dark and clear for a moment.
+- The BFG's lens and the axe's cut aren't too pale on foggy maps anymore.
 - The words on the Railgun's and the Welder's screen are right on OpenGL now, AntiDrv included. They had the wrong colours and sat in the wrong spot, the Railgun's were on top of its charge bars.
 - Shock waves, the BFG's lens and the axe's cut don't stretch what's behind them anymore on AntiDrv.
 
