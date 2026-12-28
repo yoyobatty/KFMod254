@@ -78,10 +78,10 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
-- The Infected Soldier isn't a statue anymore. He walks, raises his gun to shoot about every 1.2 seconds and claws you up close. Before this he just slid around and never attacked.
 - Zeds keep moving their legs when they claw, scream or flinch on the move. The Siren and the Clot used to walk on the spot or freeze from the waist down.
 - When someone else shoots a Winchester, the flash, smoke and tracers come out of the end of the barrel. They started halfway down it.
 - The floor doesn't turn pink anymore under lots of bile or blood.
+- The Infected Soldier isn't a statue anymore on maps that have him, like KF-Horztal. He walks, raises his gun to shoot about every 1.2 seconds and claws you up close. Before this he just slid around and never attacked.
 - Fog looks right inside shock waves now. On foggy maps like KF-Manor the trees and buildings behind a blast went dark and clear for a moment.
 - The BFG's lens and the axe's cut aren't too pale on foggy maps anymore.
 - The words on the Railgun's and the Welder's screen are right on OpenGL now, AntiDrv included. They had the wrong colours and sat in the wrong spot, the Railgun's were on top of its charge bars.
