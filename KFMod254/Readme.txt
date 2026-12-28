@@ -1,5 +1,5 @@
 KFMod 2.54 - Killing Floor for Unreal Tournament 2004
-Build of 2026-12-26
+Build of 2026-12-28
 
 
 WHAT YOU NEED
@@ -78,6 +78,10 @@ lists every setting. With nothing set the game plays as before.
 
 WHAT'S NEW IN THIS BUILD
 
+- The words on the Railgun's and the Welder's screen are right on OpenGL now, AntiDrv included. They had the wrong colours and sat in the wrong spot, the Railgun's were on top of its charge bars.
+- Shock waves, the BFG's lens and the axe's cut don't stretch what's behind them anymore on AntiDrv.
+
+Earlier in 2026-12-26's build:
 - The Patriarch doesn't stop for a moment anymore when he double jumps on his way to heal. The claw swing from the last test build did that, now he keeps running while he swings.
 - The Patriarch swings his claw when he knocks a prop out of his way and when he double jumps. He had no animation for either before. The swing can hit you if you're close.
 - Props lying in a big pile don't jump around anymore when you play online. They kept rising out of the pile and getting put back every few seconds, and it never stopped.
